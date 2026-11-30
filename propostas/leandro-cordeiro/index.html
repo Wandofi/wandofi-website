@@ -354,6 +354,11 @@ footer{padding-top:3rem}
 .resumo .dm-bento>*:not(.estudio) h3{color:#111214}
 .resumo .estudio p{color:#d3d9e0}
 .resumo .estudio .k{color:#a9bcc4}
+
+/* fotografia do Leandro */
+img.avatar.foto,img.ph.foto{display:block;object-fit:cover;padding:0;background:#c9cdd2!important}
+img.avatar.foto{border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 6px 18px -6px rgba(14,22,30,.35)}
+img.ph.foto{width:100%;height:auto;aspect-ratio:1;border-radius:24px;border:1px solid rgba(255,255,255,.7)}
 </style>
 </head>
 <body>
@@ -378,7 +383,7 @@ footer{padding-top:3rem}
 
 <main id="conteudo" data-dm="bento:1 toque-humano:1 serifa-editorial:1">
 <section class="hero" id="comecar" data-pos="fundo"><div class="wrap">
-  <div class="who"><div class="avatar" aria-hidden="true">[foto]</div><p><b>Leandro Cordeiro</b><span>Advogado estagiário na <a href="https://vpa.pt" rel="noopener">VPA.pt</a>, Lisboa</span></p></div>
+  <div class="who"><img class="avatar foto" src="assets/leandro-avatar.webp" alt="" width="120" height="120" fetchpriority="high"><p><b>Leandro Cordeiro</b><span>Advogado estagiário na <a href="https://vpa.pt" rel="noopener">VPA.pt</a>, Lisboa</span></p></div>
   <div class="hero-txt">
   <h1>Apoio jurídico para quem <em class="dm-serifa">chega</em>, contrata ou cria em Portugal.</h1>
   <p class="lead">Imigração empresarial, contratos e direito da música, em português, inglês ou francês.</p>
@@ -437,7 +442,7 @@ footer{padding-top:3rem}
 </div></section>
 
 <section class="about" id="sobre"><div class="wrap">
-  <div class="ph" role="img" aria-label="Espaço para a fotografia do advogado">Fotografia [por fazer]</div>
+  <img class="ph foto" src="assets/leandro-sobre.webp" alt="Leandro Cordeiro" width="800" height="800" loading="lazy" decoding="async">
   <div>
     <h2 class="t">Olá, o meu nome é <span class="dm-rabisco">Leandro</span>.</h2>
     <p class="big">Sou advogado estagiário, angolano, a exercer em Portugal na VPA. Conheço o percurso da imigração também do lado de quem o faz.</p>
