@@ -63,7 +63,12 @@ SERVICOS = {
     '/blog/sites-e-ia-em-2027/':
         ['/criacao-de-sites/', '/seo/geo-aeo/', '/seo/seo-local/'],
 
+    '/blog/ataque-site-ministerio-justica/':
+        ['/criacao-de-sites/', '/seo/seo-tecnico/'],
+
     # --- SEO e respostas de IA ----------------------------------------------
+    '/blog/gemini-dezembro-2026/':
+        ['/automacoes/agentes-de-ia/', '/seo/geo-aeo/'],
     '/blog/business-hub-chatgpt/':
         ['/seo/geo-aeo/'],
     '/blog/aparecer-nas-respostas-do-chatgpt/':

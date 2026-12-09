@@ -51,6 +51,8 @@ ANCORA = {
  '/blog/mcp-execucao-de-codigo/': 'O MCP e a execução de código agêntica',
  '/blog/anuncios-chatgpt-google-ai-mode/': 'O novo mapa dos anúncios com IA',
  '/blog/business-hub-chatgpt/': 'Reclamar o negócio no ChatGPT',
+ '/blog/gemini-dezembro-2026/': 'O Gemini em Dezembro de 2026',
+ '/blog/ataque-site-ministerio-justica/': 'O ataque ao site da Justiça',
  '/casos/':                      'Casos',
  '/casos/#caso-reconciliacao':   'Caso: reconciliação bancária',
  '/sobre/':                      'Sobre',
@@ -117,6 +119,8 @@ JUNTAR = {
  '/gestao-de-trafego/chatgpt-ads/':['/seo/geo-aeo/', '/gestao-de-trafego/', '/diagnostico/'],
  '/automacoes/':              ['/automacoes/chatbot-whatsapp/', '/automacoes/agentes-de-ia/', '/diagnostico/'],
  # O blog. Cada artigo leva artigos vizinhos e as paginas de servico do tema.
+ '/blog/gemini-dezembro-2026/': ['/automacoes/agentes-de-ia/', '/automacoes/', '/seo/geo-aeo/', '/blog/seo-ai-overviews-modo-ia-google/', '/blog/anuncios-chatgpt-google-ai-mode/', '/diagnostico/'],
+ '/blog/ataque-site-ministerio-justica/': ['/criacao-de-sites/', '/seo/seo-tecnico/', '/blog/php2shell-dados-de-clientes/', '/automacoes/', '/diagnostico/'],
  '/blog/business-hub-chatgpt/': ['/seo/geo-aeo/', '/blog/aparecer-nas-respostas-do-chatgpt/', '/seo/seo-local/', '/gestao-de-trafego/chatgpt-ads/', '/blog/anuncios-chatgpt-google-ai-mode/', '/diagnostico/'],
  '/blog/anuncios-chatgpt-google-ai-mode/': ['/gestao-de-trafego/chatgpt-ads/', '/gestao-de-trafego/', '/seo/geo-aeo/', '/criacao-de-sites/', '/blog/seo-ai-overviews-modo-ia-google/', '/blog/sites-e-ia-em-2027/', '/diagnostico/'],
  '/blog/':                    ['/blog/criar-site-com-ia/', '/blog/sites-e-ia-em-2027/', '/blog/google-core-update-novembro-2026/', '/blog/siglas-seo-marketing-digital/', '/seo/consultor-seo/', '/automacoes/', '/diagnostico/'],
@@ -198,15 +202,23 @@ MAX = 7
 # /criacao-de-sites/ nao tinha artigo nenhum no bloco e passa a ter dois.
 TECTO = {'/seo/': 14,
 '/casos/': 8,
-'/automacoes/agentes-de-ia/': 8,
+# 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
+# ou ataque ao site da Justica) sem tirar nada do que la estava.
+'/automacoes/agentes-de-ia/': 9,
 '/seo/agencia-seo-porto/': 8,
 '/seo/contabilistas/': 8,
          '/seo/sectores/': 9,
-         '/seo/geo-aeo/': 11,
+         # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
+         # ou ataque ao site da Justica) sem tirar nada do que la estava.
+         '/seo/geo-aeo/': 12,
          '/seo/consultor-seo/': 8,
-         '/seo/seo-tecnico/': 9,
+         # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
+         # ou ataque ao site da Justica) sem tirar nada do que la estava.
+         '/seo/seo-tecnico/': 10,
          '/seo/seo-local/': 8,
-         '/criacao-de-sites/': 9,
+         # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
+         # ou ataque ao site da Justica) sem tirar nada do que la estava.
+         '/criacao-de-sites/': 10,
          '/automacoes/': 11,
          '/gestao-de-trafego/': 8,
          # 26/11/2026: subiu de 7 para 8 para a pagina de servico mostrar o

@@ -5,8 +5,22 @@
     <link>https://wandofi.pt/blog/</link>
     <description>SEO, sites e automacoes para negocios em Portugal. Escrito por Mauro Cordeiro, consultor de projectos em Lisboa.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wandofi.pt/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Site do Ministério da Justiça atacado: o que aprender</title>
+      <link>https://wandofi.pt/blog/ataque-site-ministerio-justica/</link>
+      <guid isPermaLink="true">https://wandofi.pt/blog/ataque-site-ministerio-justica/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Um portal do Ministério da Justiça amanheceu com uma mensagem de um grupo que se diz Gothic Panda Enterprises. O que está confirmado, o que é alegado, e seis medidas para qualquer empresa com site.</description>
+    </item>
+    <item>
+      <title>Gemini em Dezembro de 2026: o que muda para automações e SEO</title>
+      <link>https://wandofi.pt/blog/gemini-dezembro-2026/</link>
+      <guid isPermaLink="true">https://wandofi.pt/blog/gemini-dezembro-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Google mexeu no Gemini em Dezembro: modelos descontinuados a 15, cache durável, tradução de voz em tempo real. O que é ruído, o que obriga a agir, e o que isto diz ao SEO.</description>
+    </item>
     <item>
       <title>Business Hub do ChatGPT: reclamar a sua empresa em Portugal</title>
       <link>https://wandofi.pt/blog/business-hub-chatgpt/</link>
@@ -132,13 +146,6 @@
       <guid isPermaLink="true">https://wandofi.pt/blog/ai-act-ia-no-marketing/</guid>
       <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
       <description>Desde agosto de 2026 há regras europeias para quem usa IA. Em linguagem simples, o que o AI Act muda para o marketing do seu negócio, sem alarmismo.</description>
-    </item>
-    <item>
-      <title>Como abrir uma empresa em Portugal</title>
-      <link>https://wandofi.pt/blog/como-abrir-uma-empresa-em-portugal/</link>
-      <guid isPermaLink="true">https://wandofi.pt/blog/como-abrir-uma-empresa-em-portugal/</guid>
-      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Guia prático para abrir uma empresa em Portugal. O que decidir antes, como criar a empresa na hora ou online, e o que tratar nos primeiros dias.</description>
     </item>
   </channel>
 </rss>
