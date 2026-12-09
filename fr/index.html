@@ -1626,9 +1626,9 @@ body.inicial .vitrine{
   -webkit-mask-image:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%);
   mask-image:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%)}
 body.inicial .vitrine__inclina{position:absolute;inset:-35% -40%;transform:rotate(-14deg);display:flex;flex-direction:column;justify-content:center;gap:22px}
-body.inicial .fila{display:flex;gap:22px;width:max-content;animation:in-desliza 48s linear infinite;will-change:transform}
-body.inicial .fila--2{animation-duration:58s;animation-direction:reverse}
-body.inicial .fila--3{animation-duration:52s}
+body.inicial .fila{display:flex;gap:22px;width:max-content;animation:in-desliza 29s linear infinite;will-change:transform}
+body.inicial .fila--2{animation-duration:35s;animation-direction:reverse}
+body.inicial .fila--3{animation-duration:42s}
 @keyframes in-desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 body.inicial .cartao{position:relative;width:300px;aspect-ratio:16/10;border-radius:16px;overflow:hidden;
   border:1px solid var(--line);background:var(--campo);box-shadow:0 30px 60px rgba(0,0,0,.45);flex:none}
@@ -1860,14 +1860,17 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
           }).join("");
         }
         /* Duas voltas iguais, porque o keyframe desliza exactamente metade.
-           A construcao fica para depois do primeiro desenho: trinta e seis cartoes de
+           A construcao fica para depois do primeiro desenho: vinte e seis cartoes de
            uma vez custavam 100 ms de trabalho no fio principal de um telemovel,
            e isto e decoracao. A caixa ja tem altura fixa, por isso nada salta. */
         /* Cada site vive numa fila so (tres, tres e dois), para a mesma capa
-           nunca aparecer em duas filas ao mesmo tempo. Dentro da fila o grupo
-           volta a entrar ate a meia volta ser mais larga do que a caixa. */
+           nunca aparecer em duas filas ao mesmo tempo. As filas sao curtas de
+           proposito: com doze cartoes a fila passava os 8192 px de textura num
+           telemovel de ecra 3x, e o Safari deixava a fila parada ou vazia.
+           As duracoes no CSS acompanham a largura, para a velocidade ficar a
+           mesma de antes. */
         function montaVitrine() {
-          [[4, 5, 0, 4, 5, 0], [6, 3, 1, 6, 3, 1], [2, 7, 2, 7, 2, 7]].forEach(function (o, k) {
+          [[4, 5, 0], [6, 3, 1], [2, 7, 2, 7]].forEach(function (o, k) {
             var f = document.getElementById("in-f" + (k + 1));
             if (f) { var c = cartoes(o); f.innerHTML = c + c; }
           });
