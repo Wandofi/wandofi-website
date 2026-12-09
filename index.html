@@ -1168,6 +1168,17 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
 @media (max-width:900px){
   body.inicial .vitrine{height:360px;margin-inline:calc(var(--gutter) * -1)}
   body.inicial .cartao{width:240px}
+  /* Caixa larga: duas filas de quatro, cartoes grandes, a terceira fila sai.
+     O guiao poe .duas quando a vitrine passa dos 520 px. */
+  body.inicial .vitrine.duas .cartao{width:300px}
+  body.inicial .vitrine.duas .fila--3{display:none}
+  /* A mascara do computador foi feita para uma caixa alta (437 por 620). Na
+     caixa baixa e larga daqui deixava as bordas de cima e de baixo cortadas a
+     direito: esta elipse acaba antes da borda nos quatro lados. */
+  body.inicial .vitrine{
+    -webkit-mask-image:radial-gradient(ellipse 72% 50% at 50% 50%,#000 52%,transparent 100%);
+    mask-image:radial-gradient(ellipse 72% 50% at 50% 50%,#000 52%,transparent 100%)}
+  body.inicial .vitrine.duas{height:420px}
 }
 
 /* --- Os tres passos do processo, no telemovel (16/11/2026) --------------
@@ -1330,23 +1341,61 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
           }).join("");
         }
         /* Duas voltas iguais, porque o keyframe desliza exactamente metade.
-           A construcao fica para depois do primeiro desenho: vinte e seis cartoes de
+           A construcao fica para depois do primeiro desenho: todos os cartoes de
            uma vez custavam 100 ms de trabalho no fio principal de um telemovel,
            e isto e decoracao. A caixa ja tem altura fixa, por isso nada salta. */
-        /* Cada site vive numa fila so (tres, tres e dois), para a mesma capa
-           nunca aparecer em duas filas ao mesmo tempo. As filas sao curtas de
-           proposito: com doze cartoes a fila passava os 8192 px de textura num
-           telemovel de ecra 3x, e o Safari deixava a fila parada ou vazia.
-           As duracoes no CSS acompanham a largura, para a velocidade ficar a
-           mesma de antes. */
+        /* Cada site vive numa fila so, para a mesma capa nunca aparecer em duas
+           filas ao mesmo tempo. Com a caixa estreita (computador e telemovel)
+           sao tres filas de tres, tres e dois. Com a caixa larga (tablet ou
+           janela estreita, abaixo de 900 px a vitrine passa a toda a largura)
+           um grupo de tres cabia duas vezes no ecra e a mesma capa via se nas
+           duas pontas da fila: ai sao duas filas de quatro, com cartoes de
+           300 px.
+           Cada fila repete o seu grupo so as vezes precisas para a meia volta
+           cobrir a caixa (1,35 vezes a largura mais 10 por cento da altura,
+           medido), sem buracos e sem filas compridas demais para o Safari. A
+           duracao vem da largura, para a velocidade ser sempre a mesma.
+           A animacao so arranca com .anda, depois de as filas terem cartoes:
+           arrancada com a fila vazia, o Safari deixava a fila parada. */
+        var ORDEM3 = [[4, 5, 0], [6, 3, 1], [2, 7]],
+            ORDEM2 = [[5, 0, 4, 1], [6, 3, 7, 2]],
+            RITMO = [33.5, 27.8, 31],
+            chaveVitrine = "", ouveTamanho = false;
         function montaVitrine() {
-          [[4, 5, 0], [6, 3, 1], [2, 7, 2, 7]].forEach(function (o, k) {
-            var f = document.getElementById("in-f" + (k + 1));
-            if (f) { var c = cartoes(o); f.innerHTML = c + c; }
-          });
-          /* So agora, com a largura certa, e que as filas comecam a andar. */
           var v = document.querySelector(".vitrine");
-          if (v) { void v.offsetWidth; requestAnimationFrame(function () { v.classList.add("anda"); }); }
+          if (!v) return;
+          var duas = v.offsetWidth > 520;
+          var ordens = duas ? ORDEM2 : ORDEM3;
+          var cartao = (duas || !matchMedia("(max-width:900px)").matches) ? 300 : 240;
+          var precisa = v.offsetWidth * 1.35 + v.offsetHeight * 0.1;
+          var vezes = ordens.map(function (o) {
+            return Math.max(1, Math.ceil(precisa / (o.length * (cartao + 22))));
+          });
+          var chave = (duas ? "2:" : "3:") + vezes.join(",");
+          if (!ouveTamanho) {
+            ouveTamanho = true;
+            var espera = 0;
+            addEventListener("resize", function () {
+              clearTimeout(espera);
+              espera = setTimeout(montaVitrine, 250);
+            }, { passive: true });
+          }
+          if (chave === chaveVitrine) return;
+          chaveVitrine = chave;
+          v.classList.remove("anda");
+          v.classList.toggle("duas", duas);
+          for (var k = 0; k < 3; k++) {
+            var f = document.getElementById("in-f" + (k + 1));
+            if (!f) continue;
+            var o = ordens[k];
+            if (!o) { f.innerHTML = ""; continue; }
+            var meia = "";
+            for (var i = 0; i < vezes[k]; i++) meia += cartoes(o);
+            f.innerHTML = meia + meia;
+            f.style.animationDuration = (o.length * vezes[k] * (cartao + 22) / RITMO[k]).toFixed(1) + "s";
+          }
+          void v.offsetWidth;
+          requestAnimationFrame(function () { v.classList.add("anda"); });
         }
         /* montaVitrine e chamada so depois de o titulo estar no ecra, mais
            abaixo: enquanto o Chrome procura o maior elemento desenhado, nao
