@@ -437,6 +437,10 @@ GUIAO = {
         # condicao passava a procurar uma classe que nao existe, o guiao saia
         # logo na primeira linha e a vitrine ficava vazia nas duas linguas.
         'origem: "inicial"': 'origem: "inicial-en"',
+        # rotulos dos cartoes da vitrine de projectos
+        'FADERMARKET · PLATAFORMA': 'FADERMARKET · PLATFORM',
+        'DIGA AI · PRODUTO PRÓPRIO': 'DIGA AI · OWN PRODUCT',
+        'ANA CAROLINA · LOJA ONLINE': 'ANA CAROLINA · ONLINE SHOP',
     },
     'fr': {
         'Falta o nome.': 'Il manque le nom.',
@@ -454,6 +458,10 @@ GUIAO = {
         'Enviar o mesmo por WhatsApp': 'Envoyer la même chose par WhatsApp',
         '"directo"': '"direct"',
         'origem: "inicial"': 'origem: "inicial-fr"',
+        # rotulos dos cartoes da vitrine de projectos
+        'FADERMARKET · PLATAFORMA': 'FADERMARKET · PLATEFORME',
+        'DIGA AI · PRODUTO PRÓPRIO': 'DIGA AI · PRODUIT PROPRE',
+        'ANA CAROLINA · LOJA ONLINE': 'ANA CAROLINA · BOUTIQUE EN LIGNE',
     },
 }
 
