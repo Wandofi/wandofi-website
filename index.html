@@ -1061,9 +1061,13 @@ body.inicial .vitrine{
   -webkit-mask-image:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%);
   mask-image:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%)}
 body.inicial .vitrine__inclina{position:absolute;inset:-35% -40%;transform:rotate(-14deg);display:flex;flex-direction:column;justify-content:center;gap:22px}
-body.inicial .fila{display:flex;gap:22px;width:max-content;animation:in-desliza 29s linear infinite;will-change:transform}
-body.inicial .fila--2{animation-duration:35s;animation-direction:reverse}
-body.inicial .fila--3{animation-duration:42s}
+/* A animacao so arranca quando o guiao poe .anda na vitrine, depois de as
+   filas terem cartoes. Se arrancar com a fila vazia, o Safari calcula o
+   -50% sobre largura zero e a fila fica parada. */
+body.inicial .fila{display:flex;gap:22px;width:max-content;will-change:transform}
+body.inicial .vitrine.anda .fila{animation:in-desliza 29s linear infinite}
+body.inicial .vitrine.anda .fila--2{animation-duration:35s;animation-direction:reverse}
+body.inicial .vitrine.anda .fila--3{animation-duration:42s}
 @keyframes in-desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 body.inicial .cartao{position:relative;width:300px;aspect-ratio:16/10;border-radius:16px;overflow:hidden;
   border:1px solid var(--line);background:var(--campo);box-shadow:0 30px 60px rgba(0,0,0,.45);flex:none}
@@ -1077,7 +1081,7 @@ body.inicial .cartao img{width:100%;height:100%;object-fit:cover;display:block;
   filter:saturate(.85) brightness(.92)}
 body.inicial .cartao span{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:11px;
   letter-spacing:.1em;background:rgba(18,19,22,.88);padding:5px 8px;border-radius:6px;color:var(--ink)}
-@media (prefers-reduced-motion:reduce){body.inicial .fila{animation:none}}
+@media (prefers-reduced-motion:reduce){body.inicial .vitrine.anda .fila{animation:none}}
 
 /* --- 6. Formulario no fecho da pagina ------------------------------------
    A grelha do fecho estava alinhada em baixo, o que servia quando a coluna da
@@ -1311,6 +1315,9 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
             var f = document.getElementById("in-f" + (k + 1));
             if (f) { var c = cartoes(o); f.innerHTML = c + c; }
           });
+          /* So agora, com a largura certa, e que as filas comecam a andar. */
+          var v = document.querySelector(".vitrine");
+          if (v) { void v.offsetWidth; requestAnimationFrame(function () { v.classList.add("anda"); }); }
         }
         /* montaVitrine e chamada so depois de o titulo estar no ecra, mais
            abaixo: enquanto o Chrome procura o maior elemento desenhado, nao
