@@ -27,7 +27,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Références: SEO et sites au Portugal | Wandofi PM</title>
-    <meta name="description" content="Quatre sites en ligne au Portugal et deux opérations reprises de l’intérieur. Ce qui a été fait et ce que cela a donné." />
+    <meta name="description" content="Huit sites en ligne au Portugal et trois études de cas chiffrées, en format revue. Ce qui a été fait et ce que cela a donné." />
     <meta name="robots" content="index,follow" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://wandofi.pt/fr/references/" />
@@ -39,14 +39,14 @@
     <meta property="og:url" content="https://wandofi.pt/fr/references/" />
     <meta property="og:site_name" content="Wandofi PM" />
     <meta property="og:title" content="Références: SEO et sites au Portugal | Wandofi PM" />
-    <meta property="og:description" content="Quatre sites en ligne au Portugal et deux opérations reprises de l’intérieur. Ce qui a été fait et ce que cela a donné." />
+    <meta property="og:description" content="Huit sites en ligne au Portugal et trois études de cas chiffrées, en format revue. Ce qui a été fait et ce que cela a donné." />
     <meta property="og:image" content="https://wandofi.pt/assets/og-card.jpg" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:locale:alternate" content="pt_PT" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://wandofi.pt/assets/og-card.jpg" />
     <meta name="twitter:title" content="Références: SEO et sites au Portugal | Wandofi PM" />
-    <meta name="twitter:description" content="Quatre sites en ligne au Portugal et deux opérations reprises de l’intérieur. Ce qui a été fait et ce que cela a donné." />
+    <meta name="twitter:description" content="Huit sites en ligne au Portugal et trois études de cas chiffrées, en format revue. Ce qui a été fait et ce que cela a donné." />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
@@ -1452,8 +1452,252 @@ main[data-dm*="maximalismo-asterisco:"] .page-hero__title em::before{display:non
 main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:#fff}
 /* ===== fim da zona de leitura clara ===== */
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Références en SEO et création de sites", "serviceType": "Références en SEO et création de sites", "provider": {"@type": "ProfessionalService", "name": "Wandofi PM", "url": "https://wandofi.pt/"}, "areaServed": "Portugal", "url": "https://wandofi.pt/fr/references/", "description": "Quatre sites en ligne au Portugal et deux opérations reprises de l’intérieur. Ce qui a été fait et ce que cela a donné."}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Je peux parler à vos anciens clients?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Je vous mets en relation avec des gens pour qui j’ai travaillé, et en visio j’ouvre les rapports Search Console et Mangools derrière les chiffres de cette page."}}, {"@type": "Question", "name": "Pourquoi deux dossiers sont-ils anonymes?", "acceptedAnswer": {"@type": "Answer", "text": "Parce que nommer un client demande son accord écrit, et pour ces deux-là je ne l’ai pas. Le travail est décrit exactement comme il s’est passé, simplement sans le nom."}}, {"@type": "Question", "name": "Ce sont tous les sites que vous avez faits?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ces quatre sont ceux dont le client accepte d’être nommé et dont les chiffres sont montrables. Il y en a d’autres."}}, {"@type": "Question", "name": "D’où viennent les chiffres de cette page?", "acceptedAnswer": {"@type": "Answer", "text": "De Search Console pour les positions et les impressions, et de Mangools pour les mots suivis. Ce sont des comptes auxquels on peut vous donner un accès en lecture, et c’est tout l’intérêt."}}, {"@type": "Question", "name": "Vous pouvez faire la même chose pour une activité comme la mienne?", "acceptedAnswer": {"@type": "Answer", "text": "C’est à cela que sert le premier échange. Quinze minutes sur votre site, votre marché et ceux qui se placent déjà sur vos termes, et vous repartez avec l’ordre de ce qui vaut la peine."}}]}</script>
+    <style id="pagina">
+/* ===== Revista de casos (9 de Dezembro de 2026) ==========================
+   So esta pagina a tem, por isso o CSS vive aqui e nao no
+   ferramentas/paginas.css, que viaja em todas as paginas do site.
+
+   Tres modos, escolhidos pelo guiao no atributo data-modo da seccao:
+     sem atributo  lista vertical de folhas. E o que fica sem JavaScript.
+     livro         computador com altura que chegue: duas paginas lado a
+                   lado, presas ao ecra, e a rolagem vira as folhas pela
+                   lombada.
+     lateral       telemovel, ecras baixos e movimento reduzido: as folhas
+                   deslizam de lado com scroll-snap nativo.
+
+   As paginas sao papel claro sobre a secretaria escura do site. A tecnica e
+   a do blog: mudam os valores dos tokens dentro da pagina e tudo o que la
+   esta dentro volta sozinho ao tema claro.
+
+   Movimento so com transform e opacity. Nada aqui mexe no esquema da pagina
+   depois de montada.
+   ====================================================================== */
+.revista{--papel:#dcdde1;--papel-2:#c6c7cc;--nav:3.9rem;--n:12;--passo:80vh;--cauda:36vh;
+  position:relative;border-top:1px solid var(--line-soft);
+  background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.2px);background-size:18px 18px}
+.revista__palco{max-width:calc(var(--container) + 1rem);margin-inline:auto;padding:clamp(2rem,4vw,3rem) var(--gutter)}
+.revista__cab{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;min-height:2.25rem;
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.revista__marca b{color:var(--ink);font-weight:500}
+.revista__nav{display:none;align-items:center;gap:.5rem}
+.revista[data-modo] .revista__nav{display:flex}
+.revista__conta{font-variant-numeric:tabular-nums;margin-right:.4rem}
+.revista__conta b{color:var(--ink);font-weight:500}
+.revista__seta{width:2.25rem;height:2.25rem;display:grid;place-items:center;background:none;color:var(--ink);
+  border:1px solid var(--line);border-radius:var(--r);font:inherit;font-size:.95rem;cursor:pointer;
+  transition:border-color .2s var(--ease),color .2s var(--ease),transform .3s cubic-bezier(.22,1,.36,1)}
+.revista__seta:hover{border-color:var(--red-txt);color:var(--red-txt)}
+.revista__seta:active{transform:scale(.92)}
+.revista__seta[disabled]{opacity:.35;cursor:default;pointer-events:none}
+
+/* ---------- A folha e as duas paginas ---------- */
+.livro{display:grid;gap:1.4rem;position:relative}
+.livro__base,.livro__pilha,.livro__vira{display:none}
+.folha{display:grid;grid-template-columns:1fr 1fr;border-radius:4px;overflow:hidden;
+  box-shadow:0 26px 50px -32px rgba(0,0,0,.8)}
+.pag{position:relative;min-width:0;display:flex;flex-direction:column;
+  background:var(--papel);color:#2a2a2a;color-scheme:light;
+  --ink:#050505;--ink-soft:#2a2a2a;--mute:#55565a;--line:rgba(5,5,5,.16);--line-soft:rgba(5,5,5,.08);--red-txt:#99140f;
+  font-size:.97rem;padding:clamp(1.3rem,3.4vw,2.5rem)}
+/* A dobra da lombada: sombra curta do lado de dentro de cada pagina. */
+.pag::before{content:"";position:absolute;top:0;bottom:0;width:12%;pointer-events:none}
+.pag--d::before{left:0;background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,.05) 38%,rgba(0,0,0,0))}
+.pag--e::before{right:0;background:linear-gradient(270deg,rgba(0,0,0,.2),rgba(0,0,0,.05) 38%,rgba(0,0,0,0))}
+.pag>*{position:relative}
+
+.pag .eyebrow{color:var(--red-txt);font-size:.68em;margin:0 0 1em}
+.pag__titulo{font-family:var(--serif);font-weight:400;color:var(--ink);font-size:3.2em;line-height:.94;
+  letter-spacing:-.028em;margin:0 0 .45em;text-wrap:balance}
+.folha--estudo .pag__titulo{font-size:2.6em;line-height:.98}
+.pag__texto{margin:0;font-size:1.04em;line-height:1.56;color:var(--ink-soft)}
+.pag__texto+.pag__texto{margin-top:.8em}
+.pag__nota{margin:.9em 0 0;font-size:.84em;line-height:1.5;color:var(--mute)}
+.pag__pe{margin-top:auto;padding-top:1.1em}
+.pag__folio{margin:1.1em 0 0;display:flex;justify-content:space-between;gap:1em;font-family:var(--mono);
+  font-size:.6em;letter-spacing:.13em;text-transform:uppercase;color:var(--mute)}
+.pag__folio b{font-weight:500;color:var(--ink)}
+
+/* Numero grande dos casos de estudo. */
+.numero{display:block;font-family:var(--serif);font-size:8.6em;line-height:.84;letter-spacing:-.045em;color:var(--ink);
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.numero--texto{font-size:5.6em;letter-spacing:-.035em}
+.numero__l{display:block;margin:.9em 0 0;font-family:var(--mono);font-size:.66em;line-height:1.5;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mute);max-width:32ch}
+.dados{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5em;margin:0;padding-top:1em;border-top:1px solid var(--line)}
+.dados div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.dados dd{margin:0;font-family:var(--serif);font-size:2em;line-height:1;letter-spacing:-.025em;color:var(--ink);white-space:nowrap}
+.dados dt{margin-top:.45em;font-family:var(--mono);font-size:.62em;line-height:1.45;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+
+/* Paginas dos sites. */
+.pag__img{margin:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#fff}
+.pag__img img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.pag__legenda{display:flex;justify-content:space-between;align-items:baseline;gap:1em;margin:.75em 0 0;
+  font-family:var(--mono);font-size:.62em;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+/* A ligacao ao site: discreta, em letra de legenda, sem botao. */
+.pag__legenda a{color:var(--ink);text-decoration:none;text-transform:none;letter-spacing:.02em;font-size:1.12em;
+  border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.pag__legenda a:hover{color:var(--red-txt);border-color:var(--red-txt)}
+.destaque b{display:block;font-family:var(--serif);font-weight:400;font-size:4.3em;line-height:.88;letter-spacing:-.035em;color:var(--ink)}
+.destaque span{display:block;margin-top:.8em;font-family:var(--mono);font-size:.62em;line-height:1.5;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mute);max-width:34ch}
+.ficha{margin:1.1em 0 0;border-top:1px solid var(--line)}
+.ficha div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:.9em;padding:.52em 0;border-bottom:1px solid var(--line)}
+.ficha dt{font-family:var(--mono);font-size:.62em;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-top:.35em}
+.ficha dd{margin:0;font-size:.9em;line-height:1.45;color:var(--ink)}
+
+/* Sumario. */
+.sumario{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sumario a{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:.7em;align-items:baseline;padding:.4em 0;
+  border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);
+  transition:padding .35s cubic-bezier(.22,1,.36,1),color .2s var(--ease)}
+.sumario b{font-family:var(--mono);font-weight:500;font-size:.62em;letter-spacing:.08em;color:var(--mute)}
+.sumario__t{font-family:var(--serif);font-size:1.32em;line-height:1.12;letter-spacing:-.015em}
+.sumario__r{font-family:var(--mono);font-size:.58em;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);text-align:right;white-space:nowrap}
+.sumario a:hover{padding-left:.5em;color:var(--red-txt)}
+.dica{display:none}
+.revista[data-modo=livro] .dica--livro,.revista[data-modo=lateral] .dica--lateral{display:block}
+
+/* ---------- Tira de miniaturas: todos os casos, sempre a vista ---------- */
+.tira{position:relative;margin-top:1.2rem;padding-top:.6rem}
+.tira::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--line)}
+.tira::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--red);transform-origin:left;
+  transform:scaleX(var(--prog,0));transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.tira ol{list-style:none;margin:0;padding:.4rem 2px .2rem;display:grid;grid-template-columns:repeat(12,minmax(4.6rem,1fr));gap:.55rem;
+  overflow-x:auto;scrollbar-width:none}
+.tira ol::-webkit-scrollbar{display:none}
+.tira a{display:block;text-decoration:none;color:var(--mute);font-family:var(--mono);font-size:.56rem;letter-spacing:.06em;
+  text-transform:uppercase;transition:color .25s var(--ease),transform .45s cubic-bezier(.22,1,.36,1)}
+.tira__m{display:block;aspect-ratio:16/10;border-radius:3px;overflow:hidden;background:var(--papel);opacity:.5;
+  transition:opacity .3s var(--ease),box-shadow .3s var(--ease)}
+.tira__m img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.tira__m--tipo{display:grid;place-items:center;font-family:var(--serif);font-size:1.05rem;letter-spacing:-.02em;
+  text-transform:none;color:#050505}
+.tira__t{display:block;margin-top:.4rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tira__t b{font-weight:500;color:var(--ink);margin-right:.45em}
+.tira a:hover,.tira a[aria-current]{color:var(--ink);transform:translateY(-3px)}
+.tira a:hover .tira__m,.tira a[aria-current] .tira__m{opacity:1}
+.tira a[aria-current] .tira__m{box-shadow:0 0 0 2px var(--red)}
+
+/* ---------- Entradas do conteudo de cada folha ---------- */
+.revista.anima .an{opacity:0;transform:translateY(1.1em);
+  transition:opacity .55s var(--ease),transform .8s cubic-bezier(.22,1,.36,1);
+  transition-delay:calc(var(--o,0) * 75ms + 90ms)}
+.revista.anima .is-aberta .an{opacity:1;transform:none}
+.revista.anima .folha:not(.is-aberta) .an{transition-duration:.01s;transition-delay:0s}
+.revista.anima .pag__img{clip-path:inset(0 0 100% 0);transition:opacity .55s var(--ease),transform .8s cubic-bezier(.22,1,.36,1),clip-path .95s cubic-bezier(.65,0,.35,1);transition-delay:.12s}
+.revista.anima .is-aberta .pag__img{clip-path:inset(0)}
+.revista.anima .pag__img img{transform:scale(1.14);transition:transform 1.6s cubic-bezier(.22,1,.36,1) .12s}
+.revista.anima .is-aberta .pag__img img{transform:none}
+.revista.anima .folha:not(.is-aberta) .pag__img,.revista.anima .folha:not(.is-aberta) .pag__img img{transition-duration:.01s;transition-delay:0s}
+/* O fio por baixo do sobretitulo cresce quando a folha abre. */
+.pag .eyebrow::after{content:"";display:block;height:1px;margin-top:.9em;background:var(--line);transform-origin:left}
+.revista.anima .pag .eyebrow::after{transform:scaleX(0);transition:transform .9s cubic-bezier(.65,0,.35,1) .25s}
+.revista.anima .is-aberta .pag .eyebrow::after{transform:none}
+
+/* ======================= MODO LIVRO ======================= */
+.revista[data-modo=livro]{height:calc((var(--n) - 1) * var(--passo) + var(--cauda) + 100vh - var(--nav))}
+.revista[data-modo=livro] .revista__palco{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:.7rem;padding-block:.75rem .7rem;
+  perspective:2400px;overflow:hidden}
+.revista[data-modo=livro] .revista__cab,.revista[data-modo=livro] .tira{margin:0}
+.revista[data-modo=livro] .tira ol{max-width:60rem;margin-inline:auto;grid-template-columns:repeat(12,minmax(0,1fr))}
+.revista[data-modo=livro] .revista__palco>*{min-width:0}
+/* Livro baixo (portateis de 13 polegadas): o texto aperta um nada para caber. */
+@container (max-height:540px){
+  .pag__texto{font-size:.98em;line-height:1.48}
+  .pag__pe{padding-top:.7em}
+  .pag__folio{margin-top:.7em}
+  .pag__nota{margin-top:.6em}
+  .ficha div{padding:.4em 0}
+}
+.revista[data-modo=livro] .livro{display:block;justify-self:center;align-self:center;height:100%;max-height:41rem;
+  aspect-ratio:1.84/1;max-width:calc(100% - 1.4rem);container-type:size;perspective:2600px;z-index:2;
+  transform-origin:50% 100%;
+  transform:translateY(calc((1 - var(--entra,1)) * 7vh))
+    rotateX(calc((1 - var(--entra,1)) * 20deg + var(--ty,0deg))) rotateY(var(--tx,0deg))
+    scale(calc(.88 + var(--entra,1) * .12))}
+/* A capa dura por baixo das folhas e a espessura das folhas de cada lado. */
+.revista[data-modo=livro] .livro__base{display:block;position:absolute;inset:-7px -10px;border-radius:7px;background:#101114;
+  box-shadow:0 0 0 1px rgba(255,255,255,.06),0 46px 70px -38px rgba(0,0,0,.9)}
+.revista[data-modo=livro] .livro__pilha{display:block;position:absolute;top:3px;bottom:3px;width:9px;
+  background:repeating-linear-gradient(90deg,#c9cacf 0 1px,#9d9ea4 1px 2px)}
+.revista[data-modo=livro] .livro__pilha--e{right:100%;transform-origin:right;transform:scaleX(calc(.12 + var(--pe,0) * .88))}
+.revista[data-modo=livro] .livro__pilha--d{left:100%;transform-origin:left;transform:scaleX(calc(1 - var(--pe,0) * .88))}
+
+.revista[data-modo=livro] .folha{display:contents}
+.revista[data-modo=livro] .pag{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;
+  font-size:clamp(.8rem,2.5cqh,1rem);padding:clamp(1.1rem,5.2cqh,2.5rem) clamp(1.2rem,3.3cqw,2.7rem);
+  opacity:0;pointer-events:none}
+.revista[data-modo=livro] .pag--e{left:0;border-radius:4px 0 0 4px}
+.revista[data-modo=livro] .pag--d{left:50%;border-radius:0 4px 4px 0}
+.revista[data-modo=livro] .pag.vis{opacity:1;pointer-events:auto;transform:rotateY(calc(var(--a,0) * 1deg))}
+.revista[data-modo=livro] .pag--e.vis{transform-origin:100% 50%}
+.revista[data-modo=livro] .pag--d.vis{transform-origin:0 50%}
+/* Antes de o guiao correr, a primeira folha ja esta aberta. */
+.revista[data-modo=livro]:not(.pronta) .folha:first-of-type .pag{opacity:1;pointer-events:auto}
+/* Sombra da folha que vira (--v) e sombra que ela deixa na folha de baixo (--s). */
+.pag::after{content:"";position:absolute;inset:0;pointer-events:none;display:none}
+.revista[data-modo=livro] .pag::after{display:block}
+.revista[data-modo=livro] .pag--d::after{background:
+  linear-gradient(90deg,rgb(0 0 0 / calc(var(--s,0) * .5)),rgb(0 0 0 / 0) 78%),
+  linear-gradient(90deg,rgb(0 0 0 / calc(var(--v,0) * .5)),rgb(255 255 255 / calc(var(--v,0) * .16)))}
+.revista[data-modo=livro] .pag--e::after{background:
+  linear-gradient(270deg,rgb(0 0 0 / calc(var(--s,0) * .5)),rgb(0 0 0 / 0) 78%),
+  linear-gradient(270deg,rgb(0 0 0 / calc(var(--v,0) * .5)),rgb(255 255 255 / calc(var(--v,0) * .16)))}
+
+/* Os cantos: clicar na margem de fora vira a folha, e o canto levanta ao passar. */
+.revista[data-modo=livro] .livro__vira{display:block;position:absolute;top:0;bottom:0;width:2.1rem;z-index:8;
+  background:none;border:0;padding:0;cursor:pointer}
+.revista[data-modo=livro] .livro__vira--e{left:0}
+.revista[data-modo=livro] .livro__vira--d{right:0}
+.livro__vira::after{content:"";position:absolute;bottom:0;width:var(--canto,0px);height:var(--canto,0px);
+  transition:width .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1)}
+.livro__vira--d::after{right:0;background:linear-gradient(315deg,var(--papel-2) 0 50%,#f3f3f5 50%,#b9bac0 100%);
+  box-shadow:-5px -5px 10px -4px rgba(0,0,0,.35);border-top-left-radius:3px}
+.livro__vira--e::after{left:0;background:linear-gradient(45deg,var(--papel-2) 0 50%,#f3f3f5 50%,#b9bac0 100%);
+  box-shadow:5px -5px 10px -4px rgba(0,0,0,.35);border-top-right-radius:3px}
+.livro__vira:hover{--canto:46px}
+.livro__vira[disabled]{display:none!important}
+@keyframes convida{0%,62%,100%{width:0;height:0}74%,88%{width:34px;height:34px}}
+.revista.convida .livro__vira--d::after{animation:convida 3.4s cubic-bezier(.22,1,.36,1) 1.2s infinite}
+
+/* ======================= MODO LATERAL ======================= */
+.revista[data-modo=lateral] .revista__palco{padding-inline:0;max-width:none}
+.revista[data-modo=lateral] .revista__cab,.revista[data-modo=lateral] .tira{margin-inline:var(--gutter)}
+.revista[data-modo=lateral] .livro{display:flex;gap:clamp(.8rem,2.2vw,1.5rem);overflow-x:auto;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;scrollbar-width:none;perspective:1500px;
+  padding:.9rem max(6%,calc((100% - 60rem) / 2)) 1.9rem}
+.revista[data-modo=lateral] .livro::-webkit-scrollbar{display:none}
+.revista[data-modo=lateral] .folha{flex:0 0 min(100%,60rem);scroll-snap-align:center;scroll-snap-stop:always;
+  transform-origin:calc(50% - var(--d,0) * 50%) 50%;
+  transform:rotateY(calc(var(--d,0) * -18deg)) scale(calc(1 - var(--ad,0) * .07));
+  opacity:calc(1 - var(--ad,0) * .45)}
+
+@media (max-width:760px){
+  .folha{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .pag::before{display:none}
+  .pag{font-size:.95rem;padding:1.25rem 1.2rem}
+  .pag--e{padding-bottom:.4rem}
+  .pag--d{padding-top:1rem}
+  .pag--e .pag__folio{display:none}
+  .pag--e .pag__pe{padding-top:1.3em}
+  .pag__titulo{font-size:2.3em}
+  .folha--estudo .pag__titulo{font-size:1.9em}
+  .numero{font-size:5.2em;margin-top:.15em}
+  .numero--texto{font-size:3.9em}
+  .destaque b{font-size:3em}
+  .sumario__r{display:none}
+  .sumario a{grid-template-columns:2em minmax(0,1fr)}
+  .tira ol{grid-template-columns:repeat(12,5.1rem)}
+  .revista__marca span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .tira::after,.tira a,.sumario a,.livro__vira::after{transition:none}
+  .revista.convida .livro__vira--d::after{animation:none}
+}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Références en SEO et création de sites", "serviceType": "Références en SEO et création de sites", "provider": {"@type": "ProfessionalService", "name": "Wandofi PM", "url": "https://wandofi.pt/"}, "areaServed": "Portugal", "url": "https://wandofi.pt/fr/references/", "description": "Huit sites en ligne au Portugal et trois études de cas chiffrées, en format revue. Ce qui a été fait et ce que cela a donné."}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Je peux parler à vos anciens clients?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Je vous mets en relation avec des gens pour qui j’ai travaillé, et en visio j’ouvre les rapports Search Console et Mangools derrière les chiffres de cette page."}}, {"@type": "Question", "name": "Pourquoi les trois études de cas sont-elles anonymes?", "acceptedAnswer": {"@type": "Answer", "text": "Parce que nommer un client demande son accord écrit, et pour ces clients je ne l’ai pas. Le travail est décrit exactement comme il s’est passé, simplement sans le nom."}}, {"@type": "Question", "name": "Ce sont tous les sites que vous avez faits?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ces huit sont ceux que je peux montrer avec nom et adresse. Il y en a d’autres."}}, {"@type": "Question", "name": "D’où viennent les chiffres de cette page?", "acceptedAnswer": {"@type": "Answer", "text": "De Search Console pour les positions et les impressions, et de Mangools pour les mots suivis. Ce sont des comptes auxquels on peut vous donner un accès en lecture, et c’est tout l’intérêt."}}, {"@type": "Question", "name": "Vous pouvez faire la même chose pour une activité comme la mienne?", "acceptedAnswer": {"@type": "Answer", "text": "C’est à cela que sert le premier échange. Quinze minutes sur votre site, votre marché et ceux qui se placent déjà sur vos termes, et vous repartez avec l’ordre de ce qui vaut la peine."}}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Français", "item": "https://wandofi.pt/fr/"}, {"@type": "ListItem", "position": 2, "name": "Références", "item": "https://wandofi.pt/fr/references/"}]}</script>
   </head>
   <body>
@@ -1494,18 +1738,98 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
     <main id="main" data-dm="manual-de-nave:2 toque-humano:1 tipografia-cinetica:1">
       <section class="page-hero">
         <div class="container">
-          <p class="page-hero__crumb"><a href="/fr/">Français</a><span class="sep">/</span><a href="/en/seo-consultant-lisbon/">Références</a></p>
+          <p class="page-hero__crumb"><a href="/fr/">Français</a><span class="sep">/</span><a href="/fr/references/">Références</a></p>
           <p class="eyebrow">Références · Portugal · En français</p>
           <h1 class="h1 page-hero__title">Du travail qui reste en <em class="dm-rabisco">marche</em>.</h1>
-          <p class="lead page-hero__lead">Quatre sites en ligne au Portugal et deux opérations reprises de l’intérieur. Pour chacun, ce qui a été fait et ce que cela a donné, avec les rapports ouvrables en visio.</p>
-          <div class="page-hero__actions"><a class="btn btn--red" href="#contact">Quinze minutes, en visio<span class="arrow" aria-hidden="true">↗</span></a></div>
-          <dl class="page-hero__metas"><div><dt class="k">Sites en ligne</dt><dd class="v">Quatre, nommés, avec l’accord du client</dd></div><div><dt class="k">Opérations</dt><dd class="v">Deux, anonymes, à la demande des clients</dd></div><div><dt class="k">Preuves</dt><dd class="v">Search Console et Mangools, ouverts en visio</dd></div></dl>
+          <p class="lead page-hero__lead">Huit sites en ligne au Portugal et trois études de cas chiffrées. Pour chacun, ce qui a été fait et ce que cela a donné, page par page, avec les rapports ouvrables en visio.</p>
+          <div class="page-hero__actions"><a class="btn btn--red" href="#contact">Quinze minutes, en visio<span class="arrow" aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="#revista">Ouvrir la revue <span class="arrow" aria-hidden="true">↓</span></a></div>
+          <dl class="page-hero__metas"><div><dt class="k">Sites en ligne</dt><dd class="v">Huit, avec nom et adresse</dd></div><div><dt class="k">Études de cas</dt><dd class="v">Trois, anonymes, à la demande des clients</dd></div><div><dt class="k">Preuves</dt><dd class="v">Search Console et Mangools, ouverts en visio</dd></div></dl>
         </div>
       </section>
-<section class="section"><div class="container"><div class="prose"><p class="answer">Tout ce qui est sur cette page a déjà eu lieu et est déjà publié en portugais. Je ne mets pas ici un chiffre que je ne peux pas ouvrir devant vous, et je ne nomme pas un client qui n’a pas accepté de l’être.</p><p class="body">Les deux opérations restent anonymes parce que c’est la règle posée par ces clients. L’une est un cabinet d’avocats à Lisbonne et l’autre un cabinet comptable. Tout le reste du travail est décrit tel quel.</p></div></div></section>
-<section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">Les quatre sites</p><h2 class="h2">En ligne au Portugal, avec le client nommé</h2></header><ul class="deliver"><li><b>Clean Contas</b>: comptabilité TVDE pour chauffeurs et gestionnaires de flotte, dans tout le pays et 100% en ligne. Site statique, pages de service par type de client, blog, et contacts comptés par téléphone et par WhatsApp. Première page de Google sur "cae 49320", position 8 sur 380 recherches par mois.</li><li><b>FaderMarket</b>: une place de marché de barbiers à Lisbonne et au Luxembourg, en quatre langues. Réservation sans compte, agenda du barbier avec blocages, code QR pour la vitrine, courriels transactionnels, et un serveur MCP pour que des assistants d’IA puissent réserver. Produit propre, en ligne depuis octobre 2026.</li><li><b>Reparar Trotinete</b>: un atelier de trottinettes et vélos électriques à Lisbonne. Une page unique avec services, marques, prix et questions, faite pour transformer la visite en appel. Sur un domaine neuf et sans autorité, position 6 à Lisbonne sur "reparação trotinetes lisboa".</li><li><b>SPAZ Beauty</b>: un institut de beauté à Amadora. Une page unique pensée d’abord pour le téléphone, réservation en ligne reliée service par service, données structurées de salon, et les dix localités desservies déclarées une à une.</li><li><b>Les deux opérations</b>: un cabinet d’avocats à Lisbonne, où trois comptes bancaires et deux systèmes ont été réconciliés en un seul processus, et un cabinet comptable arrivé dans le pack local de Lisbonne avec un site neuf.</li></ul></div></section>
-<section class="section"><div class="container"><div class="prose"><h2 class="h2">Ce que ces dossiers ont en commun</h2><p class="body">Aucun n’a commencé par un problème de marketing. Ils ont commencé par une activité qui tournait et un site que personne ne trouvait, ou par un processus qui dépendait d’une personne se souvenant de le faire.</p><p class="body">La deuxième chose qu’ils partagent est que je n’y suis plus. Chacun a été livré documenté, sur les comptes du client, ce qui est le seul test honnête pour savoir si le travail était fini.</p><h2 class="h2">Ce qui n’est pas sur cette page</h2><p class="body">Des chiffres dont je ne peux pas montrer la source, des clients qui n’ont pas accepté d’être nommés, et des courbes avant et après avec l’axe coupé là où cela arrange. Si un chiffre compte pour votre décision, demandez-le en visio et j’ouvre le compte.</p><h2 class="h2">Comment lire une référence, la mienne ou une autre</h2><p class="body">Demandez quel mot-clé, quel volume de recherche, et quelle position aujourd’hui. Une référence sans ces trois éléments est une histoire. Avec eux, c’est une affirmation que vous vérifiez en trente secondes depuis votre téléphone.</p></div></div></section>
-<section class="section"><div class="container"><header class="section__head"><h2 class="h2">Questions fréquentes</h2></header><div class="faq"><details><summary>Je peux parler à vos anciens clients ?</summary><div class="a"><p>Oui. Je vous mets en relation avec des gens pour qui j’ai travaillé, et en visio j’ouvre les rapports Search Console et Mangools derrière les chiffres de cette page.</p></div></details><details><summary>Pourquoi deux dossiers sont-ils anonymes ?</summary><div class="a"><p>Parce que nommer un client demande son accord écrit, et pour ces deux-là je ne l’ai pas. Le travail est décrit exactement comme il s’est passé, simplement sans le nom.</p></div></details><details><summary>Ce sont tous les sites que vous avez faits ?</summary><div class="a"><p>Non. Ces quatre sont ceux dont le client accepte d’être nommé et dont les chiffres sont montrables. Il y en a d’autres.</p></div></details><details><summary>D’où viennent les chiffres de cette page ?</summary><div class="a"><p>De Search Console pour les positions et les impressions, et de Mangools pour les mots suivis. Ce sont des comptes auxquels on peut vous donner un accès en lecture, et c’est tout l’intérêt.</p></div></details><details><summary>Vous pouvez faire la même chose pour une activité comme la mienne ?</summary><div class="a"><p>C’est à cela que sert le premier échange. Quinze minutes sur votre site, votre marché et ceux qui se placent déjà sur vos termes, et vous repartez avec l’ordre de ce qui vaut la peine.</p></div></details></div></div></section>
+<section class="section"><div class="container"><div class="prose"><p class="answer">Tout ce qui est sur cette page a déjà eu lieu et est déjà publié en portugais. Je ne mets pas ici un chiffre que je ne peux pas ouvrir devant vous, et je ne nomme pas un client qui n’a pas accepté de l’être.</p><p class="body">Les trois études de cas restent anonymes parce que c’est la règle posée par ces clients. Elles viennent d’un cabinet d’avocats à Lisbonne et d’un cabinet comptable. Tout le reste du travail est décrit tel quel.</p></div></div></section>
+<section class="revista" id="revista" aria-label="Revue de références">
+<div class="revista__palco">
+<div class="revista__cab"><p class="revista__marca" style="margin:0"><b>Wandofi PM</b><span> · Revue de références · décembre 2026</span></p><div class="revista__nav"><span class="revista__conta" aria-live="polite"><b>00</b> / 11</span><button class="revista__seta" type="button" data-passo="-1" aria-label="Page précédente">←</button><button class="revista__seta" type="button" data-passo="1" aria-label="Page suivante">→</button></div></div>
+<div class="livro">
+<span class="livro__base" aria-hidden="true"></span><span class="livro__pilha livro__pilha--e" aria-hidden="true"></span><span class="livro__pilha livro__pilha--d" aria-hidden="true"></span>
+<article class="folha folha--sumario" id="sumario">
+<div class="pag pag--e"><p class="eyebrow an" style="--o:0">Dans ce numéro</p><h2 class="pag__titulo an" style="--o:1">Onze dossiers, page par page.</h2><p class="pag__texto an" style="--o:2">Trois études de cas chiffrées, pour des clients qui restent anonymes par principe. Huit sites en ligne, avec nom et adresse. Sur chaque page, je dis ce qui a été fait et ce que cela a donné.</p><p class="pag__texto an" style="--o:3">J’ai plus de sites en ligne que ceux présentés ici. En visio, j’ouvre les rapports Search Console et Mangools.</p><div class="pag__pe"><p class="pag__nota dica dica--livro an" style="--o:4">Faites défiler la page pour tourner la feuille. Les flèches du clavier, les coins du papier et les vignettes en bas marchent aussi.</p><p class="pag__nota dica dica--lateral an" style="--o:4">Glissez sur le côté pour tourner la feuille, ou touchez une vignette.</p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Sommaire</p><ol class="sumario an" style="--o:2"><li><a href="#caso-seo"><b>01</b><span class="sumario__t">Un SEO qui amène des contacts</span><span class="sumario__r">Cabinet d’avocats</span></a></li><li><a href="#caso-seo-local"><b>02</b><span class="sumario__t">Première page sur la carte</span><span class="sumario__r">Cabinet comptable</span></a></li><li><a href="#caso-reconciliacao"><b>03</b><span class="sumario__t">Rapprochement financier</span><span class="sumario__r">Cabinet juridique</span></a></li><li><a href="#sites"><b>04</b><span class="sumario__t">Clean Contas</span><span class="sumario__r">Comptabilité</span></a></li><li><a href="#site-diga-ai"><b>05</b><span class="sumario__t">Diga AI</span><span class="sumario__r">Agents d’IA</span></a></li><li><a href="#site-fadermarket"><b>06</b><span class="sumario__t">FaderMarket</span><span class="sumario__r">Produit propre</span></a></li><li><a href="#site-leandro-cordeiro"><b>07</b><span class="sumario__t">Leandro Cordeiro</span><span class="sumario__r">Avocat</span></a></li><li><a href="#site-ana-carolina"><b>08</b><span class="sumario__t">Ana Carolina Perfect Beauty</span><span class="sumario__r">Beauté</span></a></li><li><a href="#site-reparar-trotinete"><b>09</b><span class="sumario__t">Reparar Trotinete</span><span class="sumario__r">Atelier local</span></a></li><li><a href="#site-spaz-beauty"><b>10</b><span class="sumario__t">SPAZ Beauty</span><span class="sumario__r">Beauté de proximité</span></a></li><li><a href="#site-limpacondutas"><b>11</b><span class="sumario__t">Limpacondutas</span><span class="sumario__r">Services aux restaurants</span></a></li></ol><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>00 / 11</b></p></div></div>
+</article>
+<article class="folha folha--estudo" id="caso-seo">
+<div class="pag pag--e"><p class="eyebrow an" style="--o:0">Étude de cas · SEO et contenu</p><h2 class="pag__titulo an" style="--o:1">Un SEO qui amène des contacts · cabinet d’avocats, Lisbonne</h2><div class="pag__pe"><p class="an" style="--o:2;margin:0"><span class="numero" data-conta="+55">+55</span><span class="numero__l">contacts organiques éligibles en 3 mois</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="pag__texto an" style="--o:2">Refonte technique du site, SEO et production de contenu juridique en portugais européen. En trois mois, de juillet à septembre 2026, le site est devenu la première source de nouveaux contacts du cabinet : demandes éligibles par le formulaire et par l’adresse générale, rendez-vous pris sur Calendly et clients signés. Le travail réunit trois fonctions qu’on achète d’habitude séparément : maintenance du site, SEO et contenu.</p><div class="pag__pe"><dl class="dados an" style="--o:3"><div><dt>clics Google en septembre 2026</dt><dd data-conta="398">398</dd></div><div><dt>impressions dans la recherche Google en septembre</dt><dd>84&nbsp;000</dd></div></dl><p class="pag__nota an" style="--o:4">Client anonyme par principe. En visio, j’ouvre les rapports.</p><p class="pag__folio"><span>Page</span><b>01 / 11</b></p></div></div>
+</article>
+<article class="folha folha--estudo" id="caso-seo-local">
+<div class="pag pag--e"><p class="eyebrow an" style="--o:0">Étude de cas · SEO local</p><h2 class="pag__titulo an" style="--o:1">Première page sur la carte · cabinet comptable, Lisbonne</h2><div class="pag__pe"><p class="an" style="--o:2;margin:0"><span class="numero numero--texto">Map Pack</span><span class="numero__l">"contabilidade lisboa", 220 recherches par mois</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="pag__texto an" style="--o:2">Nouveau site sous Astro et Cloudflare, migré sans perte de positions, fiche d’établissement Google, SEO technique et mesure des conversions. En trois mois, depuis juillet 2026, le cabinet est entré dans le Map Pack de Google sur "contabilidade lisboa", les trois résultats de la carte affichés avant tout le reste, et y est resté depuis. Sur des recherches nationales comme "contabilista certificado", 860 recherches par mois, le site est déjà apparu dans le top 10 de Google à plusieurs dates. Les positions organiques bougent d’une semaine à l’autre, alors le chiffre retenu ici est celui de la carte. Dans Google Ads, avec la mesure des contacts installée et les campagnes réorganisées, le coût par clic est passé de 0,89 € à 0,44 € et le cabinet a reçu 32 contacts en un mois, à 11,78 € chacun.</p><div class="pag__pe"><dl class="dados an" style="--o:3"><div><dt>impressions dans la recherche Google en septembre 2026</dt><dd>7&nbsp;000</dd></div><div><dt>coût par clic des annonces, contre 0,89 € quatre mois plus tôt</dt><dd data-conta="0,44&nbsp;€">0,44&nbsp;€</dd></div></dl><p class="pag__nota an" style="--o:4">Client anonyme par principe. En visio, j’ouvre les rapports.</p><p class="pag__folio"><span>Page</span><b>02 / 11</b></p></div></div>
+</article>
+<article class="folha folha--estudo" id="caso-reconciliacao">
+<div class="pag pag--e"><p class="eyebrow an" style="--o:0">Étude de cas · Automatisation</p><h2 class="pag__titulo an" style="--o:1">Rapprochement financier · cabinet juridique, Lisbonne</h2><div class="pag__pe"><p class="an" style="--o:2;margin:0"><span class="numero" data-conta="~92%">~92%</span><span class="numero__l">rapprochement automatique</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="pag__texto an" style="--o:2">Trois comptes bancaires, deux systèmes de facturation, des exports qui ne se parlaient pas, des dossiers papier et des vérifications à la main. J’ai conçu un système intégré en Apps Script qui relie Drive, codes QR et Avaza, et rapproche BPI et Millennium de TOConline et d’Avaza par une clé de référence.</p><div class="pag__pe"><dl class="dados an" style="--o:3"><div><dt>clôture mensuelle</dt><dd>5&nbsp;h → 20&nbsp;min</dd></div><div><dt>dossiers indexés lors de la reprise</dt><dd data-conta="800+">800+</dd></div></dl><p class="pag__nota an" style="--o:4">Client anonyme par principe. En visio, j’ouvre les rapports.</p><p class="pag__folio"><span>Page</span><b>03 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="sites">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/clean-contas-1000.webp" srcset="/assets/casos/clean-contas-680.webp 680w, /assets/casos/clean-contas-1000.webp 1000w, /assets/casos/clean-contas.webp?v=20261201 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de Clean Contas, comptabilité et conseil pour petites entreprises au Portugal et en Angola" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://cleancontas.com/" target="_blank" rel="noopener">cleancontas.com <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>Position 8</b><span>"cae 49320" sur Google, 380 recherches par mois</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Site et SEO · Comptabilité</p><h2 class="pag__titulo an" style="--o:2">Clean Contas</h2><p class="pag__texto an" style="--o:3">Comptabilité et conseil pour PME, entrepreneurs individuels et indépendants, au Portugal et en Angola, avec les chauffeurs VTC (TVDE) comme spécialité, 100% en ligne. Cinq pages de service sur le même modèle, un diagnostic qui commence par le choix du service, un appel de 15 minutes par WhatsApp, la plateforme client et des guides avec sources officielles.</p><dl class="ficha an" style="--o:4"><div><dt>Base</dt><dd>Site statique sur Cloudflare Pages</dd></div><div><dt>Mesure</dt><dd>Contacts par téléphone et WhatsApp, 13 recherches suivies chaque semaine</dd></div><div><dt>Résultat</dt><dd>Première page de Google sur "cae 49320"</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>04 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-diga-ai">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/diga-ai-1000.webp" srcset="/assets/casos/diga-ai-680.webp 680w, /assets/casos/diga-ai-1000.webp 1000w, /assets/casos/diga-ai.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de Diga AI, avec un téléphone à cadran jaune sur fond vert" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://digaai.pt/" target="_blank" rel="noopener">digaai.pt <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>3 canaux</b><span>téléphone, WhatsApp et courriel traités par un agent</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Produit propre · Agents d’IA</p><h2 class="pag__titulo an" style="--o:2">Diga AI</h2><p class="pag__texto an" style="--o:3">Réceptionniste virtuelle à base d’IA pour les PME. Elle répond au téléphone et sur WhatsApp, et prépare les réponses aux courriels, en portugais du Portugal. Le site vend le service sans détour : un téléphone à cadran animé par le défilement, une simulation d’appel tout en haut, des exemples de conversation par canal, des prix affichés et une section entière sur ce que l’agent ne fait pas.</p><dl class="ficha an" style="--o:4"><div><dt>Langues</dt><dd>Portugais, anglais et français</dd></div><div><dt>Base</dt><dd>Cloudflare Pages, avec formulaire propre et blog</dd></div><div><dt>État</dt><dd>Produit propre, en ligne depuis décembre 2026</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>05 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-fadermarket">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/fadermarket-1000.webp" srcset="/assets/casos/fadermarket-680.webp 680w, /assets/casos/fadermarket-1000.webp 1000w, /assets/casos/fadermarket.webp?v=20261201 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de FaderMarket, avec zéro commission l’année du lancement et le choix entre le Portugal et le Luxembourg" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://fadermarket.com/" target="_blank" rel="noopener">fadermarket.com <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>4 langues</b><span>une place de marché pour Lisbonne et le Luxembourg</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Plateforme · Produit propre</p><h2 class="pag__titulo an" style="--o:2">FaderMarket</h2><p class="pag__texto an" style="--o:3">Place de marché de barbiers à Lisbonne et au Luxembourg, en quatre langues. Réservation sans compte, agenda du barbier avec blocages, pages de salon, code QR pour la vitrine, courriels transactionnels et un serveur MCP pour que des assistants d’IA puissent réserver.</p><dl class="ficha an" style="--o:4"><div><dt>Base</dt><dd>Cloudflare Pages, Functions et D1</dd></div><div><dt>État</dt><dd>Produit propre, lancé en octobre 2026</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>06 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-leandro-cordeiro">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/leandro-cordeiro-1000.webp" srcset="/assets/casos/leandro-cordeiro-680.webp 680w, /assets/casos/leandro-cordeiro-1000.webp 1000w, /assets/casos/leandro-cordeiro.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil du site de Leandro Cordeiro, avocat stagiaire à Lisbonne, qui demande par où le visiteur veut commencer" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://leandro-cordeiro.pt/" target="_blank" rel="noopener">leandro-cordeiro.pt <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>1 jour ouvré</b><span>délai de réponse écrit sur le site</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Site · Avocat</p><h2 class="pag__titulo an" style="--o:2">Leandro Cordeiro</h2><p class="pag__texto an" style="--o:3">Avocat stagiaire à Lisbonne, en immigration d’entreprise, contrats et droit de la musique, en portugais, anglais et français. Une page unique qui commence par demander par où vous voulez commencer : qui représente une entreprise, qui vient vivre au Portugal et qui travaille dans la musique suivent chacun un chemin différent. Ensuite, trois étapes, avec tout convenu par écrit avant de commencer.</p><dl class="ficha an" style="--o:4"><div><dt>Mesure</dt><dd>Seulement après consentement, appels et courriels comptés</dd></div><div><dt>Base</dt><dd>Cloudflare Pages, domaine propre</dd></div><div><dt>État</dt><dd>En ligne depuis décembre 2026</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>07 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-ana-carolina">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/ana-carolina-1000.webp" srcset="/assets/casos/ana-carolina-680.webp 680w, /assets/casos/ana-carolina-1000.webp 1000w, /assets/casos/ana-carolina.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de la boutique Ana Carolina Perfect Beauty, avec des cheveux humains naturels vendus au gramme" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://acperfectbeauty.eu/" target="_blank" rel="noopener">acperfectbeauty.eu <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>7 langues</b><span>une boutique de cheveux au gramme pour l’Europe</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Boutique en ligne · Beauté</p><h2 class="pag__titulo an" style="--o:2">Ana Carolina Perfect Beauty</h2><p class="pag__texto an" style="--o:3">Boutique de cheveux humains naturels vendus au gramme, de 30 centimètres à 1 mètre, en 15 couleurs, avec des produits pour les cheveux et la peau choisis par une coiffeuse qui a plus de dix ans de métier. Le visiteur compose ses cheveux dans un configurateur qui affiche le prix au gramme et le total TTC avant de les mettre dans le panier. Le logo a été redessiné en vectoriel.</p><dl class="ficha an" style="--o:4"><div><dt>Envoi</dt><dd>De l’entrepôt en Belgique vers l’Europe</dd></div><div><dt>Base</dt><dd>Cloudflare Pages, domaine propre</dd></div><div><dt>État</dt><dd>En ligne depuis décembre 2026</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>08 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-reparar-trotinete">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/reparar-trotinete-1000.webp" srcset="/assets/casos/reparar-trotinete-680.webp 680w, /assets/casos/reparar-trotinete-1000.webp 1000w, /assets/casos/reparar-trotinete.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de Reparar Trotinete, atelier de trottinettes électriques à Lisbonne" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://www.reparartrotinete.pt/" target="_blank" rel="noopener">reparartrotinete.pt <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>Position 6</b><span>"reparação trotinetes lisboa", à Lisbonne</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Site · Atelier local</p><h2 class="pag__titulo an" style="--o:2">Reparar Trotinete</h2><p class="pag__texto an" style="--o:3">Atelier de trottinettes et vélos électriques à Lisbonne. Un site d’une page avec services, marques, prix et questions fréquentes, conçu pour transformer la visite en appel.</p><dl class="ficha an" style="--o:4"><div><dt>Départ</dt><dd>Domaine neuf, sans autorité</dd></div><div><dt>Résultat</dt><dd>Position 6 à Lisbonne, à côté de Worten et OLX</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>09 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-spaz-beauty">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/silvia-paz-1000.webp" srcset="/assets/casos/silvia-paz-680.webp 680w, /assets/casos/silvia-paz-1000.webp 1000w, /assets/casos/silvia-paz.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de silviapaz.pt, institut de beauté à Amadora" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://silviapaz.pt/" target="_blank" rel="noopener">silviapaz.pt <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>10 localités</b><span>déclarées une à une, de Reboleira à Sintra</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Site · Beauté de proximité</p><h2 class="pag__titulo an" style="--o:2">SPAZ Beauty</h2><p class="pag__texto an" style="--o:3">Institut de beauté à Amadora : ongles en gel, esthétique et formation. Une page unique pensée d’abord pour le téléphone, réservation en ligne reliée service par service, galerie de réalisations et contacts. En dessous, ce qui met un commerce local sur la carte : données structurées de salon et fiche d’établissement Google reliée au site.</p><dl class="ficha an" style="--o:4"><div><dt>Base</dt><dd>Domaine propre, hébergé sur Cloudflare</dd></div><div><dt>Carte</dt><dd>Fiche d’établissement Google reliée au site</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>10 / 11</b></p></div></div>
+</article>
+<article class="folha folha--site" id="site-limpacondutas">
+<div class="pag pag--e"><figure class="pag__img an" style="--o:0"><img src="/assets/casos/limpa-condutas-1000.webp" srcset="/assets/casos/limpa-condutas-680.webp 680w, /assets/casos/limpa-condutas-1000.webp 1000w, /assets/casos/limpa-condutas.webp 1600w" sizes="(min-width:960px) 28rem, 86vw" width="1600" height="1000" alt="Page d’accueil de Limpacondutas, nettoyage certifié des conduits de restaurants à Lisbonne" loading="lazy" decoding="async" /></figure><p class="pag__legenda an" style="--o:1"><span>Page d’accueil</span><a href="https://limpacondutas.pt/" target="_blank" rel="noopener">limpacondutas.pt <span aria-hidden="true">↗</span></a></p><div class="pag__pe"><p class="destaque an" style="--o:2;margin:0"><b>À toute heure</b><span>demandes enregistrées par un assistant automatique</span></p><p class="pag__folio"><span>Wandofi PM · Références</span><span>décembre 2026</span></p></div></div>
+<div class="pag pag--d"><p class="eyebrow an" style="--o:1">Site et SEO · Services aux restaurants</p><h2 class="pag__titulo an" style="--o:2">Limpacondutas</h2><p class="pag__texto an" style="--o:3">Nettoyage de conduits, hottes et extracteurs de cuisines professionnelles à Lisbonne, avec rapport photo et certificat pour l’assurance, l’HACCP et l’ASAE. Un site d’une page fait pour l’appel : le téléphone reste toujours visible et un assistant automatique enregistre les demandes en dehors des heures.</p><dl class="ficha an" style="--o:4"><div><dt>Zone</dt><dd>Lisbonne et son agglomération</dd></div><div><dt>Conversion</dt><dd>Appel direct, avec prise de rendez-vous en dehors des heures de service</dd></div></dl><div class="pag__pe"><p class="pag__folio"><span>Page</span><b>11 / 11</b></p></div></div>
+</article>
+<button class="livro__vira livro__vira--e" type="button" tabindex="-1" aria-hidden="true" data-passo="-1"></button><button class="livro__vira livro__vira--d" type="button" tabindex="-1" aria-hidden="true" data-passo="1"></button>
+</div>
+<nav class="tira" aria-label="Toutes les références"><ol><li><a href="#sumario"><span class="tira__m tira__m--tipo" aria-hidden="true">§</span><span class="tira__t"><b>00</b>Sommaire</span></a></li><li><a href="#caso-seo"><span class="tira__m tira__m--tipo" aria-hidden="true">+55</span><span class="tira__t"><b>01</b>Avocats</span></a></li><li><a href="#caso-seo-local"><span class="tira__m tira__m--tipo" aria-hidden="true">Carte</span><span class="tira__t"><b>02</b>Comptabilité</span></a></li><li><a href="#caso-reconciliacao"><span class="tira__m tira__m--tipo" aria-hidden="true">~92%</span><span class="tira__t"><b>03</b>Rapprochement</span></a></li><li><a href="#sites"><span class="tira__m"><img src="/assets/casos/clean-contas-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>04</b>Clean Contas</span></a></li><li><a href="#site-diga-ai"><span class="tira__m"><img src="/assets/casos/diga-ai-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>05</b>Diga AI</span></a></li><li><a href="#site-fadermarket"><span class="tira__m"><img src="/assets/casos/fadermarket-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>06</b>FaderMarket</span></a></li><li><a href="#site-leandro-cordeiro"><span class="tira__m"><img src="/assets/casos/leandro-cordeiro-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>07</b>Leandro Cordeiro</span></a></li><li><a href="#site-ana-carolina"><span class="tira__m"><img src="/assets/casos/ana-carolina-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>08</b>Ana Carolina</span></a></li><li><a href="#site-reparar-trotinete"><span class="tira__m"><img src="/assets/casos/reparar-trotinete-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>09</b>Reparar Trotinete</span></a></li><li><a href="#site-spaz-beauty"><span class="tira__m"><img src="/assets/casos/silvia-paz-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>10</b>SPAZ Beauty</span></a></li><li><a href="#site-limpacondutas"><span class="tira__m"><img src="/assets/casos/limpa-condutas-192.webp" width="192" height="120" alt="" loading="lazy" decoding="async" /></span><span class="tira__t"><b>11</b>Limpacondutas</span></a></li></ol></nav>
+</div>
+</section>
+<script>
+/* Escolhe o modo antes da primeira pintura, para a pagina nao saltar. */
+(function(){var s=document.getElementById("revista");if(!s)return;var r=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+s.setAttribute("data-modo",(!r&&window.innerWidth>=960&&window.innerHeight>=700)?"livro":"lateral");
+var n=document.querySelector(".nav");if(n)s.style.setProperty("--nav",n.offsetHeight+"px");})();
+</script>
+<section class="section"><div class="container">
+<div class="prose">
+<h2 class="h2" id="quadro-dos-sites">Les huit sites en un tableau</h2>
+<p class="body">La même chose que dans la revue, en trois lignes par projet, pour comparer avant de lire.</p>
+</div>
+<div class="quadro-wrap quadro-wrap--largo"><table class="quadro quadro--cartoes"><thead><tr><th>Projet</th><th>L’activité</th><th>Ce que j’ai fait</th><th>Où il en est</th></tr></thead><tbody>
+<tr><td data-r="Projet"><b>Clean Contas</b></td><td data-r="L’activité">Comptabilité et conseil pour PME, entrepreneurs individuels et indépendants au Portugal et en Angola, spécialité TVDE, 100% en ligne</td><td data-r="Ce que j’ai fait">Site statique sur Cloudflare Pages, cinq pages de service sur un modèle, diagnostic avec choix du service, blog, guides et mesure des contacts par téléphone et WhatsApp</td><td data-r="Où il en est">Première page de Google sur "cae 49320", position 8 sur 380 recherches par mois</td></tr>
+<tr><td data-r="Projet"><b>Diga AI</b></td><td data-r="L’activité">Réceptionniste virtuelle à base d’IA pour PME : téléphone, WhatsApp et courriel, en portugais européen</td><td data-r="Ce que j’ai fait">Site en trois langues avec simulation d’appel, exemples de conversation par canal, prix affichés, blog et formulaire propre</td><td data-r="Où il en est">Produit propre, en ligne depuis décembre 2026</td></tr>
+<tr><td data-r="Projet"><b>FaderMarket</b></td><td data-r="L’activité">Place de marché de barbiers à Lisbonne et au Luxembourg, en quatre langues</td><td data-r="Ce que j’ai fait">Réservation sans compte, agenda du barbier avec blocages, pages de salon, code QR, courriels transactionnels et serveur MCP pour les réservations faites par des assistants d’IA</td><td data-r="Où il en est">Produit propre, en ligne depuis octobre 2026</td></tr>
+<tr><td data-r="Projet"><b>Leandro Cordeiro</b></td><td data-r="L’activité">Avocat stagiaire à Lisbonne : immigration d’entreprise, contrats et droit de la musique</td><td data-r="Ce que j’ai fait">Page unique avec trois entrées par type de visiteur, étapes du processus, questions fréquentes et mesure seulement avec consentement</td><td data-r="Où il en est">Domaine propre sur Cloudflare, en ligne depuis décembre 2026</td></tr>
+<tr><td data-r="Projet"><b>Ana Carolina Perfect Beauty</b></td><td data-r="L’activité">Cheveux humains naturels vendus au gramme, avec des produits pour les cheveux et la peau</td><td data-r="Ce que j’ai fait">Boutique en sept langues, configurateur avec prix au gramme et total TTC, logo redessiné en vectoriel</td><td data-r="Où il en est">Domaine propre sur Cloudflare, en ligne depuis décembre 2026</td></tr>
+<tr><td data-r="Projet"><b>Reparar Trotinete</b></td><td data-r="L’activité">Atelier de trottinettes et vélos électriques à Lisbonne</td><td data-r="Ce que j’ai fait">Site d’une page avec services, marques, prix et questions fréquentes, conçu pour transformer la visite en appel</td><td data-r="Où il en est">Position 6 à Lisbonne sur "reparação trotinetes lisboa", à côté de Worten et OLX</td></tr>
+<tr><td data-r="Projet"><b>SPAZ Beauty</b></td><td data-r="L’activité">Institut de beauté à Amadora : ongles en gel, esthétique et formation</td><td data-r="Ce que j’ai fait">Page unique pensée d’abord pour le téléphone, réservation en ligne reliée service par service, données structurées de salon et les dix localités desservies déclarées une à une</td><td data-r="Où il en est">Domaine propre sur Cloudflare, avec la fiche d’établissement Google reliée au site</td></tr>
+<tr><td data-r="Projet"><b>Limpacondutas</b></td><td data-r="L’activité">Nettoyage de conduits, hottes et extracteurs de cuisines professionnelles à Lisbonne</td><td data-r="Ce que j’ai fait">Site d’une page fait pour l’appel, téléphone toujours visible et assistant automatique qui enregistre les demandes à toute heure</td><td data-r="Où il en est">Lisbonne et son agglomération</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="section"><div class="container"><div class="prose"><h2 class="h2">Ce que ces dossiers ont en commun</h2><p class="body">Aucun n’a commencé par un problème de marketing. Ils ont commencé par une activité qui tournait et un site que personne ne trouvait, ou par un processus qui dépendait d’une personne se souvenant de le faire.</p><p class="body">La deuxième chose qu’ils partagent est qu’aucun n’a besoin de moi pour tourner. Le travail pour un client est livré documenté, sur ses propres comptes, ce qui est le seul test honnête pour savoir s’il était fini.</p><h2 class="h2">Ce qui n’est pas sur cette page</h2><p class="body">Des chiffres dont je ne peux pas montrer la source, des clients qui n’ont pas accepté d’être nommés, et des courbes avant et après avec l’axe coupé là où cela arrange. Si un chiffre compte pour votre décision, demandez-le en visio et j’ouvre le compte.</p><h2 class="h2">Comment lire une référence, la mienne ou une autre</h2><p class="body">Demandez quel mot-clé, quel volume de recherche, et quelle position aujourd’hui. Une référence sans ces trois éléments est une histoire. Avec eux, c’est une affirmation que vous vérifiez en trente secondes depuis votre téléphone.</p></div></div></section>
+<section class="section"><div class="container"><header class="section__head"><h2 class="h2">Questions fréquentes</h2></header><div class="faq"><details><summary>Je peux parler à vos anciens clients ?</summary><div class="a"><p>Oui. Je vous mets en relation avec des gens pour qui j’ai travaillé, et en visio j’ouvre les rapports Search Console et Mangools derrière les chiffres de cette page.</p></div></details><details><summary>Pourquoi les trois études de cas sont-elles anonymes ?</summary><div class="a"><p>Parce que nommer un client demande son accord écrit, et pour ces clients je ne l’ai pas. Le travail est décrit exactement comme il s’est passé, simplement sans le nom.</p></div></details><details><summary>Ce sont tous les sites que vous avez faits ?</summary><div class="a"><p>Non. Ces huit sont ceux que je peux montrer avec nom et adresse. Il y en a d’autres.</p></div></details><details><summary>D’où viennent les chiffres de cette page ?</summary><div class="a"><p>De Search Console pour les positions et les impressions, et de Mangools pour les mots suivis. Ce sont des comptes auxquels on peut vous donner un accès en lecture, et c’est tout l’intérêt.</p></div></details><details><summary>Vous pouvez faire la même chose pour une activité comme la mienne ?</summary><div class="a"><p>C’est à cela que sert le premier échange. Quinze minutes sur votre site, votre marché et ceux qui se placent déjà sur vos termes, et vous repartez avec l’ordre de ce qui vaut la peine.</p></div></details></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Où aller à partir d’ici</h2></header><div class="related"><a href="/fr/">Commencer ici, en français</a><a href="/fr/publicite-en-ligne/">La publicité en ligne</a><a href="/seo/" hreflang="pt-PT" lang="pt-PT" hreflang="pt-PT" lang="pt-PT">Cette page en portugais</a><a href="/fr/seo/" hreflang="pt-PT" lang="pt-PT">Le SEO en français</a><a href="/fr/automatisation/" hreflang="pt-PT" lang="pt-PT">Les sites web en français</a><a href="/diagnostico/" hreflang="pt-PT" lang="pt-PT" hreflang="pt-PT" lang="pt-PT">Diagnostic gratuit du site</a></div></div></section>
 <section class="section close" id="contact">
         <div class="container">
@@ -1534,6 +1858,241 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
         </div>
       </section>
     </main>
+    <script>
+    /* Revista de casos. Um relogio so: a posicao p (0 = sumario, 11 = ultima
+       folha). No modo livro p vem da rolagem da pagina, no modo lateral vem
+       do deslize horizontal. Setas, teclado, miniaturas e sumario apenas
+       rolam ate ao sitio certo, e o desenho segue a rolagem. Assim nada se
+       pode desencontrar.
+       Sem JavaScript fica a lista vertical de folhas, toda legivel. */
+    (function(){
+      var sec = document.getElementById("revista"); if (!sec) return;
+      var palco = sec.querySelector(".revista__palco"), livro = sec.querySelector(".livro");
+      var folhas = [].slice.call(sec.querySelectorAll(".folha")), N = folhas.length;
+      var esq = folhas.map(function(f){ return f.querySelector(".pag--e"); });
+      var dir = folhas.map(function(f){ return f.querySelector(".pag--d"); });
+      var tira = sec.querySelector(".tira ol"), elos = [].slice.call(sec.querySelectorAll(".tira a"));
+      var conta = sec.querySelector(".revista__conta b"), barra = document.querySelector(".nav");
+      var setas = [].slice.call(sec.querySelectorAll("[data-passo]"));
+      var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var modo = null, S = 0, navH = 0, pv = 0, pt = 0, raf = 0, actual = -1, virou = false;
+      var tx = 0, ty = 0, txT = 0, tyT = 0, latPend = false;
+      var ids = {}; folhas.forEach(function(f, i){ ids[f.id] = i; });
+      sec.style.setProperty("--n", N);
+      if (!reduz) sec.classList.add("anima", "convida");
+
+      function lim(v, a, b){ return v < a ? a : v > b ? b : v; }
+      function suave(t){ return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+      function dois(n){ return (n < 10 ? "0" : "") + n; }
+
+      /* Numeros que sobem, uma vez, quando a folha abre. */
+      function sobe(el){
+        var alvo = el.getAttribute("data-conta"), m = alvo.match(/[\d.,]+/); if (!m) return;
+        /* Em ingles a virgula separa milhares e o ponto as decimais; em portugues e frances e ao contrario. */
+        var en = /^en/i.test(document.documentElement.lang), md = en ? "." : ",";
+        var txt = m[0], fim = parseFloat(en ? txt.replace(/,/g, "") : txt.replace(/\./g, "").replace(",", ".")), dec = (txt.split(md)[1] || "").length;
+        var t0 = performance.now(), dur = 1100;
+        (function passo(t){
+          var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3), v = fim * e;
+          el.textContent = alvo.replace(txt, dec ? v.toFixed(dec).replace(".", md) : (en ? Math.round(v).toLocaleString("en-GB") : Math.round(v).toString()));
+          if (k < 1) requestAnimationFrame(passo); else el.textContent = alvo;
+        })(t0);
+      }
+      function abre(i, sim){
+        var f = folhas[i]; if (f._ab === sim) return; f._ab = sim;
+        f.classList.toggle("is-aberta", sim);
+        if (sim && !f._contou && !reduz && sec.classList.contains("pronta")) {
+          f._contou = true;
+          [].forEach.call(f.querySelectorAll("[data-conta]"), sobe);
+        }
+      }
+      function marca(i){
+        actual = i;
+        if (conta) conta.textContent = dois(i);
+        elos.forEach(function(a, k){ if (k === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+        sec.style.setProperty("--prog", (i / (N - 1)).toFixed(4));
+        setas.forEach(function(b){ var d = +b.getAttribute("data-passo"); b.disabled = (d < 0 && i === 0) || (d > 0 && i === N - 1); });
+        var a = elos[i];
+        if (a && tira && tira.scrollWidth > tira.clientWidth + 2) {
+          var li = a.parentNode;
+          tira.scrollTo({ left: li.offsetLeft - (tira.clientWidth - li.offsetWidth) / 2, behavior: reduz ? "auto" : "smooth" });
+        }
+        if (i > 0 && !virou) { virou = true; sec.classList.remove("convida"); }
+      }
+
+      /* ---------------- modo livro ---------------- */
+      function poe(el, a, z, s, v){
+        if (!el._vis) { el._vis = true; el.classList.add("vis"); }
+        if (el._a !== a) { el._a = a; el.style.setProperty("--a", a.toFixed(2)); }
+        if (el._z !== z) { el._z = z; el.style.zIndex = z; }
+        s = Math.round(s * 100) / 100; v = Math.round(v * 100) / 100;
+        if (el._s !== s) { el._s = s; el.style.setProperty("--s", s); }
+        if (el._v !== v) { el._v = v; el.style.setProperty("--v", v); }
+      }
+      function tira_(el){ if (el._vis !== false) { el._vis = false; el.classList.remove("vis"); el._a = el._z = el._s = el._v = null; el.style.zIndex = ""; } }
+      function pinta(p){
+        var lo = Math.floor(p + 1e-4), d = p - lo;
+        if (d < .0006 || lo >= N - 1) d = 0;
+        var hi = d ? lo + 1 : lo;
+        var ad = lim(d * 2, 0, 1);            /* a pagina direita levanta: 0 a 1 */
+        var ae = 1 - lim((d - .5) * 2, 0, 1); /* a pagina esquerda pousa: 1 a 0 */
+        for (var i = 0; i < N; i++) {
+          if (i === lo && hi !== lo) {
+            poe(esq[i], 0, 1, 1 - ae, 0);
+            if (ad >= 1) tira_(dir[i]); else poe(dir[i], -90 * ad, 3, 0, ad);
+          } else if (i === hi && hi !== lo) {
+            if (ae >= 1) tira_(esq[i]); else poe(esq[i], 90 * ae, 3, 0, ae);
+            poe(dir[i], 0, 1, ad < 1 ? 1 - ad * .6 : 0, 0);
+          } else if (i === lo) { poe(esq[i], 0, 1, 0, 0); poe(dir[i], 0, 1, 0, 0); }
+          else { tira_(esq[i]); tira_(dir[i]); }
+          abre(i, p > i - .6 && p < i + .6);
+        }
+        sec.style.setProperty("--pe", (p / (N - 1)).toFixed(3));
+        var c = Math.round(p); if (c !== actual) marca(c);
+      }
+      function alvo(){
+        var y = navH - sec.getBoundingClientRect().top;
+        var u = lim(y / S, 0, N - 1), i = Math.floor(u), f = u - i, repouso = .4;
+        return i + (f <= repouso ? 0 : suave((f - repouso) / (1 - repouso)));
+      }
+      function entrada(){
+        var t = sec.getBoundingClientRect().top, vh = window.innerHeight;
+        var e = lim((vh - t) / (vh - navH), 0, 1);
+        sec.style.setProperty("--entra", (1 - Math.pow(1 - e, 2)).toFixed(3));
+      }
+      function quadro(){
+        raf = 0; var mexe = false;
+        pv += (pt - pv) * .17;
+        if (Math.abs(pt - pv) < .0008) pv = pt; else mexe = true;
+        pinta(pv);
+        tx += (txT - tx) * .09; ty += (tyT - ty) * .09;
+        if (Math.abs(txT - tx) + Math.abs(tyT - ty) > .004) mexe = true;
+        livro.style.setProperty("--tx", tx.toFixed(3) + "deg"); livro.style.setProperty("--ty", ty.toFixed(3) + "deg");
+        if (mexe) pede();
+      }
+      function pede(){ if (!raf) raf = requestAnimationFrame(quadro); }
+
+      /* ---------------- modo lateral ---------------- */
+      function pintaLat(){
+        latPend = false;
+        var cw = livro.clientWidth, c = livro.scrollLeft + cw / 2, melhor = 0, md = 1e9;
+        for (var i = 0; i < N; i++) {
+          var f = folhas[i], w = f.offsetWidth, d = (f.offsetLeft + w / 2 - c) / w, a = Math.abs(d);
+          if (a < md) { md = a; melhor = i; }
+          if (!reduz) { d = lim(d, -1, 1); f.style.setProperty("--d", d.toFixed(3)); f.style.setProperty("--ad", Math.abs(d).toFixed(3)); }
+          abre(i, a < .6);
+        }
+        if (melhor !== actual) marca(melhor);
+      }
+
+      /* ---------------- comum ---------------- */
+      function vai(i, salto){
+        i = lim(i, 0, N - 1);
+        var modoRolar = (salto || reduz) ? "auto" : "smooth";
+        if (modo === "livro") {
+          var topo = window.scrollY + sec.getBoundingClientRect().top - navH + i * S + 2;
+          window.scrollTo({ top: topo, behavior: modoRolar });
+        } else {
+          var f = folhas[i], r = sec.getBoundingClientRect();
+          if (r.top > window.innerHeight * .6 || r.bottom < window.innerHeight * .4) sec.scrollIntoView({ behavior: "auto", block: "start" });
+          livro.scrollTo({ left: f.offsetLeft - (livro.clientWidth - f.offsetWidth) / 2, behavior: modoRolar });
+        }
+      }
+      function limpa(){
+        for (var i = 0; i < N; i++) {
+          [esq[i], dir[i]].forEach(function(el){ el.classList.remove("vis"); el.style.zIndex = ""; el._vis = el._a = el._z = el._s = el._v = null;
+            el.style.removeProperty("--a"); el.style.removeProperty("--s"); el.style.removeProperty("--v"); });
+          folhas[i].style.removeProperty("--d"); folhas[i].style.removeProperty("--ad");
+        }
+        livro.style.removeProperty("--tx"); livro.style.removeProperty("--ty"); sec.style.removeProperty("--entra");
+      }
+      function mede(){
+        navH = barra ? barra.offsetHeight : 62;
+        S = Math.round(window.innerHeight * .8);
+        sec.style.setProperty("--nav", navH + "px");
+        sec.style.setProperty("--passo", S + "px");
+        sec.style.setProperty("--cauda", Math.round(window.innerHeight * .36) + "px");
+      }
+      function decide(){
+        var guarda = actual < 0 ? 0 : actual;
+        var m = (!reduz && window.innerWidth >= 960 && window.innerHeight >= 700) ? "livro" : "lateral";
+        mede();
+        if (m !== modo) {
+          limpa(); modo = m; sec.setAttribute("data-modo", m); actual = -1;
+          if (sec.classList.contains("pronta") && guarda) vai(guarda, true);
+        }
+        if (modo === "livro") { pt = alvo(); pv = pt; entrada(); pinta(pv); } else pintaLat();
+      }
+
+      window.addEventListener("scroll", function(){
+        if (modo !== "livro") return;
+        pt = alvo(); entrada(); pede();
+      }, { passive: true });
+      /* No telemovel as folhas sao mais altas do que o ecra. Quem le ate ao
+         fundo e desliza para a folha seguinte cairia a meio dela: quando o
+         deslize acaba, a pagina volta ao topo da revista. */
+      var tLat = 0, alinhada = 0, cab = sec.querySelector(".revista__cab");
+      function alinha(){
+        if (modo !== "lateral" || actual === alinhada) return;
+        alinhada = actual;
+        var t = cab.getBoundingClientRect().top - navH - 10;
+        if (t < -6) window.scrollTo({ top: window.scrollY + t, behavior: reduz ? "auto" : "smooth" });
+      }
+      livro.addEventListener("scroll", function(){
+        if (modo !== "lateral") return;
+        clearTimeout(tLat); tLat = setTimeout(alinha, 170);
+        if (latPend) return;
+        latPend = true; requestAnimationFrame(pintaLat);
+      }, { passive: true });
+      var tRes = 0;
+      window.addEventListener("resize", function(){ clearTimeout(tRes); tRes = setTimeout(decide, 120); });
+
+      sec.addEventListener("click", function(ev){
+        var b = ev.target.closest("[data-passo]");
+        if (b) { vai(actual + (+b.getAttribute("data-passo"))); return; }
+        var a = ev.target.closest('a[href^="#"]'); if (!a) return;
+        var id = a.getAttribute("href").slice(1);
+        if (ids[id] === undefined) return;
+        ev.preventDefault(); vai(ids[id]);
+        if (history.replaceState) history.replaceState(null, "", ids[id] ? "#" + id : location.pathname + location.search);
+      });
+      /* Quem navega com o teclado e entra numa folha fechada ve-a abrir. */
+      sec.addEventListener("focusin", function(ev){
+        var f = ev.target.closest(".folha"); if (!f) return;
+        var i = ids[f.id]; if (i !== undefined && i !== actual) vai(i);
+      });
+      document.addEventListener("keydown", function(ev){
+        if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+        if (ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+        var t = ev.target; if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
+        var r = sec.getBoundingClientRect(), meio = window.innerHeight / 2;
+        if (r.top > meio || r.bottom < meio) return;
+        ev.preventDefault(); vai(actual + (ev.key === "ArrowRight" ? 1 : -1));
+      });
+      /* O livro inclina um nada com o rato. So com rato e so no modo livro. */
+      if (window.matchMedia("(hover:hover)").matches && !reduz) {
+        palco.addEventListener("pointermove", function(ev){
+          if (modo !== "livro") return;
+          var r = palco.getBoundingClientRect();
+          txT = ((ev.clientX - r.left) / r.width - .5) * 2.6;
+          tyT = -((ev.clientY - r.top) / r.height - .5) * 1.8;
+          pede();
+        });
+        palco.addEventListener("pointerleave", function(){ txT = tyT = 0; pede(); });
+      }
+
+      decide();
+      sec.classList.add("pronta");
+      /* Endereco com ancora de um caso (ha artigos do blog a apontar para ca). */
+      function daAncora(){
+        var id = location.hash.slice(1);
+        if (id && ids[id] !== undefined) { vai(ids[id], true); if (modo === "livro") { pt = alvo(); pv = pt; pinta(pv); } }
+      }
+      daAncora();
+      window.addEventListener("load", function(){ mede(); daAncora(); if (modo === "livro") { pt = alvo(); pv = pt; entrada(); pinta(pv); } else pintaLat(); });
+      window.addEventListener("hashchange", daAncora);
+    })();
+    </script>
     <footer class="footer">
       <div class="container">
         <div class="footer__grid stagger">

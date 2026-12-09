@@ -1846,10 +1846,13 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
         /* ---------- vitrine de projectos ---------- */
         var P = [
           ["clean-contas", "CLEAN CONTAS · SITE + SEO"],
-          ["fadermarket", "FADERMARKET · PLATAFORMA"],
+          ["fadermarket", "FADERMARKET · PLATFORM"],
           ["reparar-trotinete", "REPARAR TROTINETE · SITE"],
-          ["silvia-paz", "SILVIA PAZ · SITE"],
-          ["limpa-condutas", "LIMPACONDUTAS · SITE + SEO"]
+          ["silvia-paz", "SPAZ BEAUTY · SITE"],
+          ["limpa-condutas", "LIMPACONDUTAS · SITE + SEO"],
+          ["diga-ai", "DIGA AI · OWN PRODUCT"],
+          ["leandro-cordeiro", "LEANDRO CORDEIRO · SITE"],
+          ["ana-carolina", "ANA CAROLINA · ONLINE SHOP"]
         ];
         function cartoes(ordem) {
           return ordem.map(function (i) {
@@ -1863,7 +1866,7 @@ body.inicial .pedido__aviso{margin:.7rem 0 0;font-size:.85rem;color:#ff8d84}
            uma vez custavam 100 ms de trabalho no fio principal de um telemovel,
            e isto e decoracao. A caixa ja tem altura fixa, por isso nada salta. */
         function montaVitrine() {
-          [[4, 0, 1, 2, 3], [2, 3, 4, 0, 1], [1, 4, 3, 0, 2]].forEach(function (o, k) {
+          [[5, 0, 6, 1, 7], [2, 7, 3, 5, 4], [6, 4, 1, 0, 3]].forEach(function (o, k) {
             var f = document.getElementById("in-f" + (k + 1));
             if (f) { var c = cartoes(o); f.innerHTML = c + c; }
           });

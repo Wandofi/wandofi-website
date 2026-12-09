@@ -2014,11 +2014,13 @@ var n=document.querySelector(".nav");if(n)s.style.setProperty("--nav",n.offsetHe
       /* Numeros que sobem, uma vez, quando a folha abre. */
       function sobe(el){
         var alvo = el.getAttribute("data-conta"), m = alvo.match(/[\d.,]+/); if (!m) return;
-        var txt = m[0], fim = parseFloat(txt.replace(/\./g, "").replace(",", ".")), dec = (txt.split(",")[1] || "").length;
+        /* Em ingles a virgula separa milhares e o ponto as decimais; em portugues e frances e ao contrario. */
+        var en = /^en/i.test(document.documentElement.lang), md = en ? "." : ",";
+        var txt = m[0], fim = parseFloat(en ? txt.replace(/,/g, "") : txt.replace(/\./g, "").replace(",", ".")), dec = (txt.split(md)[1] || "").length;
         var t0 = performance.now(), dur = 1100;
         (function passo(t){
           var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3), v = fim * e;
-          el.textContent = alvo.replace(txt, dec ? v.toFixed(dec).replace(".", ",") : Math.round(v).toString());
+          el.textContent = alvo.replace(txt, dec ? v.toFixed(dec).replace(".", md) : (en ? Math.round(v).toLocaleString("en-GB") : Math.round(v).toString()));
           if (k < 1) requestAnimationFrame(passo); else el.textContent = alvo;
         })(t0);
       }
