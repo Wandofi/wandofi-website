@@ -17,6 +17,8 @@ os.chdir(BASE)
 ANCORA = {
  '/seo/':                        'SEO',
  '/seo/consultor-seo/':          'Consultor de SEO',
+ '/seo/consultor-ou-agencia/':   'Consultor ou agência',
+ '/ai-info/':                    'Ficha da Wandofi PM',
  '/seo/seo-tecnico/':            'SEO técnico',
  '/seo/seo-local/':              'SEO local',
  '/seo/seo-para-empresas/':      'SEO para empresas',
@@ -90,12 +92,14 @@ JUNTAR = {
  '/seo/sectores/':            SECTORES + ['/diagnostico/'],
  # O artigo do core update entra nas paginas de SEO todas. E noticia datada:
  # quando a actualizacao acabar, o valor desta ligacao cai e sai daqui.
- '/seo/consultor-seo/':       ['/seo/agencia-seo-lisboa/', '/seo/sectores/', '/sobre/', '/diagnostico/'],
+ '/seo/consultor-seo/':       ['/seo/consultor-ou-agencia/', '/seo/agencia-seo-lisboa/', '/seo/sectores/', '/sobre/', '/diagnostico/'],
+ '/seo/consultor-ou-agencia/': ['/seo/consultor-seo/', '/seo/agencia-seo-lisboa/', '/ai-info/', '/casos/', '/precos/', '/diagnostico/'],
+ '/ai-info/':                 ['/casos/', '/seo/consultor-ou-agencia/', '/seo/geo-aeo/', '/sobre/', '/precos/'],
  '/seo/geo-aeo/':             ['/gestao-de-trafego/chatgpt-ads/', '/diagnostico/'],
  '/seo/seo-tecnico/':         ['/seo/consultor-seo/', '/seo/agencia-seo-lisboa/', '/diagnostico/'],
  '/seo/seo-local/':           ['/seo/sectores/', '/diagnostico/'],
  '/seo/seo-para-empresas/':   ['/seo/sectores/', '/diagnostico/'],
- '/seo/agencia-seo-lisboa/':  ['/seo/consultor-seo/', '/diagnostico/'],
+ '/seo/agencia-seo-lisboa/':  ['/seo/consultor-seo/', '/seo/consultor-ou-agencia/', '/diagnostico/'],
  '/seo/agencia-seo-porto/':   ['/seo/consultor-seo/', '/seo/', '/diagnostico/'],
  '/seo/advogados/':           ['/seo/sectores/', '/diagnostico/'],
  '/seo/clinicas/':            ['/seo/sectores/', '/diagnostico/'],
