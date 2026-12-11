@@ -5,8 +5,15 @@
     <link>https://wandofi.pt/blog/</link>
     <description>SEO, sites e automacoes para negocios em Portugal. Escrito por Mauro Cordeiro, consultor de projectos em Lisboa.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wandofi.pt/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A internet está a morrer? Redes sociais, bots e o que é real</title>
+      <link>https://wandofi.pt/blog/internet-morta-redes-sociais/</link>
+      <guid isPermaLink="true">https://wandofi.pt/blog/internet-morta-redes-sociais/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Há mais pedidos automáticos do que humanos às páginas web, metade das músicas novas é feita por IA e só 7% do tempo no Instagram é com amigos. Os números com fonte, quem decide por trás dos bots, e porque é que o real vai valer mais.</description>
+    </item>
     <item>
       <title>Site do Ministério da Justiça atacado: o que aprender</title>
       <link>https://wandofi.pt/blog/ataque-site-ministerio-justica/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://wandofi.pt/blog/tendencias-de-ia-em-portugal/</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <description>O que está em alta na inteligência artificial em Portugal em 2026: agentes de IA, ferramentas, automação e marketing. Guia prático, em linguagem clara.</description>
-    </item>
-    <item>
-      <title>IA no marketing e o AI Act: o que está em causa</title>
-      <link>https://wandofi.pt/blog/ai-act-ia-no-marketing/</link>
-      <guid isPermaLink="true">https://wandofi.pt/blog/ai-act-ia-no-marketing/</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Desde agosto de 2026 há regras europeias para quem usa IA. Em linguagem simples, o que o AI Act muda para o marketing do seu negócio, sem alarmismo.</description>
     </item>
   </channel>
 </rss>

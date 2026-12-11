@@ -54,6 +54,7 @@ ANCORA = {
  '/blog/anuncios-chatgpt-google-ai-mode/': 'O novo mapa dos anúncios com IA',
  '/blog/business-hub-chatgpt/': 'Reclamar o negócio no ChatGPT',
  '/blog/gemini-dezembro-2026/': 'O Gemini em Dezembro de 2026',
+ '/blog/internet-morta-redes-sociais/': 'A internet está a morrer?',
  '/blog/ataque-site-ministerio-justica/': 'O ataque ao site da Justiça',
  '/casos/':                      'Casos',
  '/casos/#caso-reconciliacao':   'Caso: reconciliação bancária',
@@ -123,6 +124,7 @@ JUNTAR = {
  '/gestao-de-trafego/chatgpt-ads/':['/seo/geo-aeo/', '/gestao-de-trafego/', '/diagnostico/'],
  '/automacoes/':              ['/automacoes/chatbot-whatsapp/', '/automacoes/agentes-de-ia/', '/diagnostico/'],
  # O blog. Cada artigo leva artigos vizinhos e as paginas de servico do tema.
+ '/blog/internet-morta-redes-sociais/': ['/seo/geo-aeo/', '/ai-info/', '/blog/ai-act-ia-no-marketing/', '/gestao-de-trafego/meta-ads/', '/blog/aparecer-nas-respostas-do-chatgpt/', '/diagnostico/'],
  '/blog/gemini-dezembro-2026/': ['/automacoes/agentes-de-ia/', '/automacoes/', '/seo/geo-aeo/', '/blog/seo-ai-overviews-modo-ia-google/', '/blog/anuncios-chatgpt-google-ai-mode/', '/diagnostico/'],
  '/blog/ataque-site-ministerio-justica/': ['/criacao-de-sites/', '/seo/seo-tecnico/', '/blog/php2shell-dados-de-clientes/', '/automacoes/', '/diagnostico/'],
  '/blog/business-hub-chatgpt/': ['/seo/geo-aeo/', '/blog/aparecer-nas-respostas-do-chatgpt/', '/seo/seo-local/', '/gestao-de-trafego/chatgpt-ads/', '/blog/anuncios-chatgpt-google-ai-mode/', '/diagnostico/'],
@@ -214,7 +216,9 @@ TECTO = {'/seo/': 14,
          '/seo/sectores/': 9,
          # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
          # ou ataque ao site da Justica) sem tirar nada do que la estava.
-         '/seo/geo-aeo/': 12,
+         # 11/12/2026: tecto +1 para mostrar o artigo da internet morta e a
+         # comparacao consultor ou agencia, sem tirar nada do que la estava.
+         '/seo/geo-aeo/': 13,
          '/seo/consultor-seo/': 8,
          # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
          # ou ataque ao site da Justica) sem tirar nada do que la estava.
@@ -233,6 +237,8 @@ TECTO = {'/seo/': 14,
          '/blog/aparecer-nas-respostas-do-chatgpt/': 9,
          '/blog/business-hub-chatgpt/': 10,
          '/blog/seo-ai-overviews-modo-ia-google/': 8,
+         '/gestao-de-trafego/meta-ads/': MAX + 1,
+         '/seo/agencia-seo-lisboa/': MAX + 1,
          '/blog/': 10}
 
 def caminho(u):

@@ -69,6 +69,8 @@ SERVICOS = {
     # --- SEO e respostas de IA ----------------------------------------------
     '/blog/gemini-dezembro-2026/':
         ['/automacoes/agentes-de-ia/', '/seo/geo-aeo/'],
+    '/blog/internet-morta-redes-sociais/':
+        ['/seo/geo-aeo/', '/gestao-de-trafego/meta-ads/'],
     '/blog/business-hub-chatgpt/':
         ['/seo/geo-aeo/'],
     '/blog/aparecer-nas-respostas-do-chatgpt/':
