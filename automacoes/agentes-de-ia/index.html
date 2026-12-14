@@ -180,12 +180,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -221,7 +221,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -282,7 +283,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -596,7 +598,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -655,7 +658,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -750,7 +754,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -777,7 +783,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -851,11 +857,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -918,7 +925,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1191,10 +1199,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1496,14 +1506,14 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
         </div>
       </section>
 <section class="section"><div class="container"><div class="prose"><p class="answer">Um agente de IA à medida é um programa que usa um modelo como o Claude ou o ChatGPT para fazer uma tarefa concreta do seu negócio, com as suas regras e ligado às suas ferramentas. Desenho as instruções e os passos, ligo o agente ao que já usa, ponho limites em código e deixo tudo a correr na nuvem. Entrego a funcionar, com documentação.</p><p class="body">Passo os dias a montar isto, para mim e para clientes. Não vendo a IA da moda: construo o agente que resolve um problema seu, meço o que poupa e digo quando uma automação simples chega e não é preciso IA nenhuma.</p></div></div></section>
-<section class="section section--panel" id="exemplos"><div class="container"><header class="section__head"><p class="eyebrow">Exemplos</p><h2 class="h2">Três agentes que já construí</h2></header><ul class="deliver"><li><b>Assistente de WhatsApp para um consultor</b>: responde a quem escreve, com a informação da base de conhecimento e nada mais, guarda o histórico de cada conversa numa folha, avisa sobre a protecção de dados na primeira mensagem, e passa ao humano quando a pergunta sai do guião. Nunca inicia conversas, por isso custa quase zero em mensagens.</li><li><b>Revisão de facturas em atraso para um escritório jurídico</b>: lê a lista de notas de honorários no Avaza, cruza com o email para ver o que já foi pago ou respondido, e produz uma folha com o estado de cada uma e o que falta cobrar. O que levava uma manhã passou a ser um pedido.</li><li><b>Relatório mensal para um gabinete de contabilidade</b>: junta Google Ads, Google Analytics e Search Console, compara com o período anterior nas janelas certas, e escreve o relatório em português claro, pronto a rever e enviar. Duas vezes por mês, sem copiar números à mão.</li></ul></div></section>
+<section class="section section--panel" id="exemplos"><div class="container"><header class="section__head"><p class="eyebrow">Exemplos</p><h2 class="h2">Três agentes que já construí</h2></header><ul class="deliver"><li><strong>Assistente de WhatsApp para um consultor</strong>: responde a quem escreve, com a informação da base de conhecimento e nada mais, guarda o histórico de cada conversa numa folha, avisa sobre a protecção de dados na primeira mensagem, e passa ao humano quando a pergunta sai do guião. Nunca inicia conversas, por isso custa quase zero em mensagens.</li><li><strong>Revisão de facturas em atraso para um escritório jurídico</strong>: lê a lista de notas de honorários no Avaza, cruza com o email para ver o que já foi pago ou respondido, e produz uma folha com o estado de cada uma e o que falta cobrar. O que levava uma manhã passou a ser um pedido.</li><li><strong>Relatório mensal para um gabinete de contabilidade</strong>: junta Google Ads, Google Analytics e Search Console, compara com o período anterior nas janelas certas, e escreve o relatório em português claro, pronto a rever e enviar. Duas vezes por mês, sem copiar números à mão.</li></ul></div></section>
 
 <section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Para situar</p><h2 class="h2">Agente de IA, chatbot ou automação: qual é a diferença?</h2></header><div class="prose"><p class="body">As três coisas aparecem misturadas nas pesquisas e nas propostas. São parentes, mas resolvem problemas diferentes, e o preço e o risco também são diferentes.</p></div><div class="quadro-wrap"><table class="quadro quadro--cartoes"><thead><tr><th>O quê</th><th>O que faz</th><th>Quando chega</th></tr></thead><tbody><tr><td data-r="O quê">Automação</td><td data-r="O que faz">Segue passos fixos: se entra uma factura, guarda na pasta, avisa por email, marca na folha. Sem IA.</td><td data-r="Quando chega">Para tudo o que é repetitivo e sem decisões. É por aqui que começo. Ver <a href="/automacoes/">automação de processos</a>.</td></tr><tr><td data-r="O quê">Chatbot</td><td data-r="O que faz">Responde a quem escreve, com a informação da empresa, dentro de um guião. Passa ao humano quando sai dele.</td><td data-r="Quando chega">Para atendimento no WhatsApp ou no site, com perguntas que se repetem. Ver <a href="/automacoes/chatbot-whatsapp/">chatbot de WhatsApp</a>.</td></tr><tr><td data-r="O quê">Agente de IA</td><td data-r="O que faz">Recebe um objectivo, lê o que precisa, decide os passos e usa ferramentas: cruza email com facturação, escreve o relatório, prepara a resposta.</td><td data-r="Quando chega">Para tarefas com julgamento, mas com regras em código e aprovação humana no início.</td></tr></tbody></table></div></div></section>
-<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como trabalha</p><h2 class="h2">Dois modos, escolhidos pelo risco</h2></header><ul class="deliver"><li><b>De acompanhamento</b>: o agente prepara e sugere, uma pessoa aprova. É por aqui que começam todos, e é o modo certo para decisões com dinheiro ou clientes.</li><li><b>Autónomo</b>: o agente faz a tarefa de ponta a ponta e regista o que fez. Para o que é repetitivo, bem definido e com pouco risco, como triagem, classificação e relatórios.</li></ul></div></section>
+<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como trabalha</p><h2 class="h2">Dois modos, escolhidos pelo risco</h2></header><ul class="deliver"><li><strong>De acompanhamento</strong>: o agente prepara e sugere, uma pessoa aprova. É por aqui que começam todos, e é o modo certo para decisões com dinheiro ou clientes.</li><li><strong>Autónomo</strong>: o agente faz a tarefa de ponta a ponta e regista o que fez. Para o que é repetitivo, bem definido e com pouco risco, como triagem, classificação e relatórios.</li></ul></div></section>
 
 <section class="section section--panel"><div class="container"><div class="prose"><p class="eyebrow">Guarda-rails</p><h2 class="h2">Regras em código, não só no texto</h2><p class="body">Um agente só com instruções bem escritas erra na primeira pergunta fora do guião. Por isso as regras importantes ficam em código: o agente só responde com valores que existem na base de conhecimento, não inventa preços nem prazos, pede aprovação antes de enviar, pagar ou apagar, regista cada acção, e a memória das conversas fica numa folha sua, não na cabeça do modelo. As decisões de arquitectura ficam escritas para não serem desfeitas por engano.</p></div></div></section>
 
-<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Do processo ao agente a correr</h2></header><ul class="deliver"><li><b>Percebo o processo</b>: onde perde tempo, onde há erros, o que se repete. Se uma automação simples chega, digo.</li><li><b>Escrevo as instruções e os passos</b>: o que o agente sabe, o que pode fazer, o que tem de perguntar.</li><li><b>Ligo às ferramentas</b>: WhatsApp, email, folhas, CRM, facturação, o site.</li><li><b>Testo com casos reais</b>: dezenas de pedidos de teste antes de ir para produção, com os erros corrigidos no código.</li><li><b>Instalo na nuvem e entrego</b>: em conta sua, documentado, e fico para a afinação das primeiras semanas.</li></ul></div></section>
+<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Do processo ao agente a correr</h2></header><ul class="deliver"><li><strong>Percebo o processo</strong>: onde perde tempo, onde há erros, o que se repete. Se uma automação simples chega, digo.</li><li><strong>Escrevo as instruções e os passos</strong>: o que o agente sabe, o que pode fazer, o que tem de perguntar.</li><li><strong>Ligo às ferramentas</strong>: WhatsApp, email, folhas, CRM, facturação, o site.</li><li><strong>Testo com casos reais</strong>: dezenas de pedidos de teste antes de ir para produção, com os erros corrigidos no código.</li><li><strong>Instalo na nuvem e entrego</strong>: em conta sua, documentado, e fico para a afinação das primeiras semanas.</li></ul></div></section>
 
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Ver também</h2></header><div class="related"><a href="/automacoes/">Automações</a><a href="/blog/agentes-de-ia-a-medida/">Agentes de IA à medida</a><a href="/blog/reconciliacao-bancaria-toconline/">Reconciliação bancária com o TOConline</a><a href="/blog/agentes-de-ia-simples-grok-bot-muse-dots/">Grok Bot, Muse e Dots</a><a href="/diagnostico/">Teste de diagnóstico</a><a href="/automacoes/chatbot-whatsapp/">Chatbot de WhatsApp</a><a href="/blog/n8n-o-que-e-para-que-serve/">n8n: o que é e para que serve</a><a href="/blog/mcp-execucao-de-codigo/">O MCP e a execução de código agêntica</a><a href="/blog/gemini-dezembro-2026/">O Gemini em Dezembro de 2026</a></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Perguntas frequentes</h2></header><div class="faq"><details><summary>O que é um agente de IA à medida?</summary><div class="a"><p>É um programa que usa um modelo de IA, como o Claude ou o ChatGPT, para fazer uma tarefa concreta do seu negócio, com as suas regras e ligado às suas ferramentas. Não é um chat genérico: tem instruções escritas para o seu caso, acesso ao que precisa, e limites que não pode passar.</p></div></details><details><summary>Que ferramentas uso para construir os agentes?</summary><div class="a"><p>Depende da tarefa. Para fluxos com WhatsApp, email e folhas, uso o n8n e o Google Apps Script. Para ler documentos, escrever relatórios e tomar decisões simples, uso os modelos da Anthropic e da OpenAI através das suas interfaces de programação. Os dados ficam nas contas do cliente, no Google Workspace ou no seu sistema.</p></div></details><details><summary>O agente pode fazer asneira?</summary><div class="a"><p>Pode, e é por isso que construo com guarda-rails em código, não só nas instruções: o agente só responde com informação que existe na base de conhecimento, pede aprovação antes de acções sensíveis e regista tudo o que faz. Nas primeiras semanas corre em modo de acompanhamento, com uma pessoa a aprovar, e só passa a autónomo quando as regras estão afinadas.</p></div></details><details><summary>Quanto custa um agente de IA?</summary><div class="a"><p>Depende do número de ferramentas a ligar, das regras a escrever e do modo de funcionamento. O teste de diagnóstico deste site dá uma estimativa para automações. O orçamento fechado sai depois do diagnóstico, por escrito, e inclui a instalação e as primeiras semanas de afinação.</p></div></details><details><summary>Preciso de ter um servidor?</summary><div class="a"><p>Não. Instalo o agente num serviço na nuvem, em conta sua, e fica a correr mesmo com o seu computador desligado. O custo de funcionamento é, em regra, de poucos euros por mês, mais o consumo do modelo de IA, que é pago ao fornecedor conforme o uso.</p></div></details></div></div></section>

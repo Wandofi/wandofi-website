@@ -185,12 +185,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -226,7 +226,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -287,7 +288,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -601,7 +603,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -660,7 +663,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -755,7 +759,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -782,7 +788,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -856,11 +862,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -923,7 +930,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1196,10 +1204,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1503,7 +1513,7 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
         </div>
       </section>
 <section class="section"><div class="container"><div class="prose"><p class="answer">I am an SEO consultant based in Lisbon and I work in English. I do technical SEO, local SEO and content for businesses that need to appear on Google in Portugal, whether the owner is here or abroad.</p><p class="body">If you are looking for an SEO agency in Lisbon, this is a different arrangement. You hire one consultant who does the work and answers for it, with no account manager between you and the person touching the site.</p></div></div></section>
-<section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">What is included</p><h2 class="h2">SEO for a business trading in Portugal</h2></header><ul class="deliver"><li><b>Technical audit</b>: indexing, speed, structure and the errors that keep pages out of the index.</li><li><b>Local SEO</b>: Google business profile, the map pack and the searches that carry local intent.</li><li><b>Content in European Portuguese</b>: written by a native speaker, for the terms that have real search volume here.</li><li><b>Migrations</b>: moving or rebuilding a site without losing the positions it already has.</li><li><b>Measurement</b>: GA4 and Search Console set up so you can see what changed, in English.</li></ul></div></section>
+<section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">What is included</p><h2 class="h2">SEO for a business trading in Portugal</h2></header><ul class="deliver"><li><strong>Technical audit</strong>: indexing, speed, structure and the errors that keep pages out of the index.</li><li><strong>Local SEO</strong>: Google business profile, the map pack and the searches that carry local intent.</li><li><strong>Content in European Portuguese</strong>: written by a native speaker, for the terms that have real search volume here.</li><li><strong>Migrations</strong>: moving or rebuilding a site without losing the positions it already has.</li><li><strong>Measurement</strong>: GA4 and Search Console set up so you can see what changed, in English.</li></ul></div></section>
 <section class="section"><div class="container"><div class="prose"><h2 class="h2">Why Portuguese search is its own problem</h2><p class="body">Your customers in Portugal search in Portuguese, on google.pt, and they use words a translation tool will get subtly wrong. An English page translated into Portuguese reads as translated, and both Google and the reader notice. Content written for this market has to be written in it.</p><p class="body">The second difference is the map. For a long list of service searches in Lisbon, Google puts a local pack above the organic results. A business that is not in it loses the click before the page is even considered. That is a profile and a citations problem, not a content problem, and it is usually the fastest thing to fix.</p><h2 class="h2">Local SEO in Lisbon, where the decision happens</h2><p class="body">Most searches with buying intent in Lisbon are local: the name of the service plus the area, or the words near me. I work the business profile, the local citations and the pages on the site for the terms that have measurable demand in the city. If you work from home or by appointment, the profile can be set up as a service area and your address stays private.</p><h2 class="h2">Technical SEO, before anything else</h2><p class="body">There is no point writing content for a site Google cannot crawl properly. I start with the technical layer: what is indexed and what is not, how fast the pages render on a phone, whether the structure tells Google what the site is about. On a site that has been rebuilt once or twice, this is usually where the losses are.</p></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Frequently asked questions</h2></header><div class="faq"><details><summary>Do you work with clients in English?</summary><div class="a"><p>Yes. The calls, the audit, the reports and the documentation are in English. Only the content published for the Portuguese market is written in Portuguese.</p></div></details><details><summary>Will my website content be in English or in Portuguese?</summary><div class="a"><p>If your customers are in Portugal, in European Portuguese, written by a native speaker. If you sell abroad from Portugal, in English. Many sites need both, and then each language gets its own pages and its own hreflang tags.</p></div></details><details><summary>Do I need a shop or an office open to the public in Lisbon?</summary><div class="a"><p>No. The Google business profile can be set up as a service area, which keeps the map and the reviews without publishing your address.</p></div></details><details><summary>How long does SEO take to show results?</summary><div class="a"><p>Technical fixes can move things in weeks. Competitive search terms take months, and on a new domain they take longer. I say which is which before we start.</p></div></details><details><summary>What does it cost?</summary><div class="a"><p>It depends on scope. I prefer a project with clear objectives to an open retainer, and the first call is what sizes the investment.</p></div></details></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Where to go from here</h2></header><div class="related"><a href="/en/">Start here, in English</a><a href="/en/digital-marketing-lisbon/">Digital marketing in Lisbon</a><a href="/seo/agencia-seo-lisboa/" hreflang="pt-PT" lang="pt-PT">This page in Portuguese</a><a href="/seo/seo-tecnico/" hreflang="pt-PT" lang="pt-PT">Technical SEO</a><a href="/seo/seo-local/" hreflang="pt-PT" lang="pt-PT">Local SEO</a><a href="/diagnostico/" hreflang="pt-PT" lang="pt-PT">Free site diagnostic</a></div></div></section>

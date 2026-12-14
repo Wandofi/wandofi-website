@@ -180,12 +180,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -221,7 +221,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -282,7 +283,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -596,7 +598,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -655,7 +658,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -750,7 +754,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -777,7 +783,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -851,11 +857,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -918,7 +925,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1191,10 +1199,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1496,10 +1506,10 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
         </div>
       </section>
 <section class="section"><div class="container"><div class="prose"><p class="answer">Um chatbot de WhatsApp é um programa que responde às mensagens que chegam ao número da sua empresa, com a informação que lhe deu e dentro de um guião. O que monto usa um modelo de IA para perceber a pergunta e escrever a resposta, mas só com o que está na base de conhecimento da empresa. Quando a conversa pede uma decisão, passa a uma pessoa e avisa.</p><p class="body"><strong>Quanto custa um chatbot com IA para WhatsApp?</strong> Há duas partes. O funcionamento, em valores de referência de Outubro de 2026, é a assinatura do n8n na nuvem, cerca de 20 euros por mês, mais cêntimos de IA para algumas centenas de mensagens; as respostas dentro das 24 horas depois de o cliente escrever não têm custo na Meta. A montagem é orçamentada à parte, depois do diagnóstico grátis de 15 minutos.</p><p class="body">Construí o primeiro para a minha própria actividade e está a correr desde Setembro de 2026. Foi desenhado para ser clonado por cliente: muda a base de conhecimento, o tom e o número, e o resto fica. Sou uma pessoa, não uma plataforma: instalo em conta sua, documento, e fico para a afinação das primeiras semanas.</p></div></div></section>
-<section class="section section--panel" id="o-que-faz"><div class="container"><header class="section__head"><h2 class="h2">O que o assistente faz quando alguém escreve</h2></header><ul class="deliver"><li><b>Acolhe</b>: responde no minuto, a qualquer hora, e avisa sobre a protecção de dados na primeira mensagem.</li><li><b>Responde às perguntas que se repetem</b>: horários, serviços, preços que quiser publicar, como marcar, onde fica. Só com o que está na base de conhecimento.</li><li><b>Faz triagem</b>: percebe se é um cliente actual, um contacto novo ou um fornecedor, e segue o guião certo para cada um.</li><li><b>Recolhe o contacto</b>: nome, assunto e a melhor forma de ligar, e guarda numa folha sua.</li><li><b>Passa ao humano</b>: quando a pergunta sai do guião, quando a pessoa pede para falar com alguém, ou quando a conversa fica difícil. Avisa por email e marca a conversa como sua até a devolver.</li><li><b>Guarda o histórico</b>: cada conversa fica registada numa folha Google da empresa, não na memória do modelo.</li></ul></div></section>
-<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Limites</p><h2 class="h2">O que o assistente não faz, de propósito</h2></header><ul class="deliver"><li><b>Não inventa</b>: não dá preços, prazos nem promessas que não estejam escritos na base de conhecimento. Se não sabe, diz que vai passar a alguém.</li><li><b>Não inicia conversas</b>: só responde a quem escreve. Por isso as mensagens ficam dentro das 24 horas em que a Meta não cobra, e a conta de mensagens é praticamente zero.</li><li><b>Não decide por si</b>: marcações, reclamações e pedidos fora do comum vão para uma pessoa.</li><li><b>Não guarda dados onde não deve</b>: o histórico fica numa folha da empresa, as credenciais ficam no n8n, e a política de privacidade do seu site passa a dizer que existe um assistente.</li></ul></div></section>
+<section class="section section--panel" id="o-que-faz"><div class="container"><header class="section__head"><h2 class="h2">O que o assistente faz quando alguém escreve</h2></header><ul class="deliver"><li><strong>Acolhe</strong>: responde no minuto, a qualquer hora, e avisa sobre a protecção de dados na primeira mensagem.</li><li><strong>Responde às perguntas que se repetem</strong>: horários, serviços, preços que quiser publicar, como marcar, onde fica. Só com o que está na base de conhecimento.</li><li><strong>Faz triagem</strong>: percebe se é um cliente actual, um contacto novo ou um fornecedor, e segue o guião certo para cada um.</li><li><strong>Recolhe o contacto</strong>: nome, assunto e a melhor forma de ligar, e guarda numa folha sua.</li><li><strong>Passa ao humano</strong>: quando a pergunta sai do guião, quando a pessoa pede para falar com alguém, ou quando a conversa fica difícil. Avisa por email e marca a conversa como sua até a devolver.</li><li><strong>Guarda o histórico</strong>: cada conversa fica registada numa folha Google da empresa, não na memória do modelo.</li></ul></div></section>
+<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Limites</p><h2 class="h2">O que o assistente não faz, de propósito</h2></header><ul class="deliver"><li><strong>Não inventa</strong>: não dá preços, prazos nem promessas que não estejam escritos na base de conhecimento. Se não sabe, diz que vai passar a alguém.</li><li><strong>Não inicia conversas</strong>: só responde a quem escreve. Por isso as mensagens ficam dentro das 24 horas em que a Meta não cobra, e a conta de mensagens é praticamente zero.</li><li><strong>Não decide por si</strong>: marcações, reclamações e pedidos fora do comum vão para uma pessoa.</li><li><strong>Não guarda dados onde não deve</strong>: o histórico fica numa folha da empresa, as credenciais ficam no n8n, e a política de privacidade do seu site passa a dizer que existe um assistente.</li></ul></div></section>
 <section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">Por dentro</p><h2 class="h2">Como está montado</h2></header><div class="prose"><p class="body">A mensagem entra pela plataforma da Meta e chega a um fluxo no <a href="/blog/n8n-o-que-e-para-que-serve/">n8n</a> com 28 passos. O fluxo verifica se a mensagem é repetida, lê o estado do contacto numa folha, decide se a conversa está em modo humano, procura a resposta na base de conhecimento, pede ao modelo de IA que a escreva no tom da empresa, envia, e regista. Antes de ir para produção correu 41 testes automáticos à lógica e um guião de dez conversas reais a partir do telemóvel.</p><p class="body">A base de conhecimento é uma folha com perguntas e respostas, que a empresa mantém sem precisar de mim. Começa com cerca de vinte linhas e cresce com as perguntas que o assistente não soube responder, que ficam registadas para isso mesmo.</p></div></div></section>
-<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Da primeira conversa ao assistente a correr</h2></header><ul class="deliver"><li><b>Diagnóstico de 15 minutos</b>: que perguntas chegam, quem responde hoje, o que pode ser respondido sem uma pessoa.</li><li><b>Base de conhecimento</b>: escrevo as primeiras vinte a trinta perguntas e respostas consigo, no tom da empresa.</li><li><b>Conta na Meta e número</b>: trato da aplicação, da verificação da empresa e da ligação do número.</li><li><b>Montagem e testes</b>: o fluxo no n8n, as regras em código, e o guião de conversas reais.</li><li><b>Entrega e afinação</b>: em conta sua, documentado, e fico nas primeiras semanas a ler as conversas e a afinar as respostas.</li></ul></div></section>
+<section class="section"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Da primeira conversa ao assistente a correr</h2></header><ul class="deliver"><li><strong>Diagnóstico de 15 minutos</strong>: que perguntas chegam, quem responde hoje, o que pode ser respondido sem uma pessoa.</li><li><strong>Base de conhecimento</strong>: escrevo as primeiras vinte a trinta perguntas e respostas consigo, no tom da empresa.</li><li><strong>Conta na Meta e número</strong>: trato da aplicação, da verificação da empresa e da ligação do número.</li><li><strong>Montagem e testes</strong>: o fluxo no n8n, as regras em código, e o guião de conversas reais.</li><li><strong>Entrega e afinação</strong>: em conta sua, documentado, e fico nas primeiras semanas a ler as conversas e a afinar as respostas.</li></ul></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Ver também</h2></header><div class="related"><a href="/automacoes/">Automações</a><a href="/automacoes/agentes-de-ia/">Agentes de IA à medida</a><a href="/blog/n8n-o-que-e-para-que-serve/">n8n: o que é e para que serve</a><a href="/diagnostico/">Teste de diagnóstico</a><a href="/blog/agentes-de-ia-a-medida/">Agentes de IA à medida</a><a href="/casos/">Casos</a><a href="/blog/mcp-execucao-de-codigo/">O MCP e a execução de código agêntica</a></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Perguntas frequentes</h2></header><div class="faq"><details><summary>Preciso do WhatsApp Business API para ter um chatbot?</summary><div class="a"><p>Sim. O chatbot liga à plataforma de WhatsApp para empresas da Meta, que é a via oficial para um programa responder em nome do seu negócio. A conta é gratuita e trato da configuração: a aplicação na Meta, o número, a verificação da empresa e a ligação ao n8n.</p></div></details><details><summary>Posso usar o número que já tenho?</summary><div class="a"><p>Pode, desde que esse número deixe de estar na aplicação WhatsApp ou WhatsApp Business do telemóvel, porque um número só pode estar numa das duas. Na prática, a maioria dos clientes prefere um número novo só para o assistente e mantém o pessoal como está.</p></div></details><details><summary>O chatbot pode responder mal?</summary><div class="a"><p>Pode, e é por isso que as regras ficam em código, não só nas instruções. Só responde com o que está na base de conhecimento da empresa, não inventa preços nem prazos, avisa sobre a protecção de dados na primeira mensagem, e passa ao humano quando a pergunta sai do guião. Antes de ir para produção corre um guião de conversas reais.</p></div></details><details><summary>Quanto custa manter o chatbot por mês?</summary><div class="a"><p>Em valores de referência de Outubro de 2026: a assinatura do n8n na nuvem, cerca de 20 euros por mês, mais o consumo do modelo de IA, que para algumas centenas de mensagens fica em cêntimos. As respostas dentro das 24 horas depois de o cliente escrever não têm custo na plataforma da Meta. A montagem é orçamentada à parte, depois do diagnóstico.</p></div></details><details><summary>O chatbot substitui uma pessoa?</summary><div class="a"><p>Não. Trata das perguntas que se repetem e do primeiro acolhimento, a qualquer hora, e entrega ao humano as conversas que pedem uma decisão. O ganho está nas horas que a equipa deixa de gastar a responder ao mesmo, e nos contactos que deixam de ficar sem resposta à noite e ao fim de semana.</p></div></details></div></div></section>
       <section class="section close" id="contacto">

@@ -180,12 +180,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -221,7 +221,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -282,7 +283,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -596,7 +598,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -655,7 +658,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -750,7 +754,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -777,7 +783,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -851,11 +857,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -918,7 +925,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1191,10 +1199,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1510,13 +1520,13 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="os-quatro-sinais">Os quatro sinais, e o que fazer com cada um</h2>
 <p class="body">Nenhum destes quatro é um defeito em si. Um sobretítulo ajuda a percorrer uma página comprida. Uma serifa dá contraste a um título. O problema é ter os quatro ao mesmo tempo, porque isso quer dizer que ninguém escolheu nenhum. A terceira coluna é a regra que uso quando pego num site.</p>
 <div class="quadro-wrap"><table class="quadro quadro--cartoes"><thead><tr><th>O sinal</th><th>Como aparece</th><th>A regra que aplico</th></tr></thead><tbody>
-<tr><td data-r="O sinal"><b>Título em serifa com a última palavra destacada</b></td><td data-r="Como aparece">Um título clássico que acaba numa palavra em itálico ou a cor, para simular elegância</td><td data-r="A regra que aplico">O destaque marca a palavra que a página defende, e só quando a página tem uma. Nunca por ser a última, nunca a mesma palavra em duas páginas, nunca em cima de uma palavra que a frase nega</td></tr>
-<tr><td data-r="O sinal"><b>Sobretítulo em maiúsculas</b></td><td data-r="Como aparece">Uma etiqueta pequena, em maiúsculas e espaçada, por cima de cada secção</td><td data-r="A regra que aplico">Um por página, o do topo, que orienta quem chega. Os outros só ficam se disserem alguma coisa que o título logo abaixo não diga. Nada de numerar secções que ninguém conta</td></tr>
-<tr><td data-r="O sinal"><b>Fundo em creme ou bege</b></td><td data-r="Como aparece">Paletas quentes e neutras usadas como atalho para parecer sofisticado</td><td data-r="A regra que aplico">Uma imagem, uma ideia, uma cor que não se repete noutra. Se duas imagens do mesmo site partilham a receita, uma delas não foi decidida</td></tr>
-<tr><td data-r="O sinal"><b>Botões em cápsula iguais aos de toda a gente</b></td><td data-r="Como aparece">Cantos muito redondos, a mesma altura e o mesmo peso de qualquer outro site gerado</td><td data-r="A regra que aplico">O raio dos cantos é uma decisão de marca, escrita uma vez numa variável e aplicada em todo o lado. Aqui são 8 px, e não há cápsulas</td></tr>
+<tr><td data-r="O sinal"><strong>Título em serifa com a última palavra destacada</strong></td><td data-r="Como aparece">Um título clássico que acaba numa palavra em itálico ou a cor, para simular elegância</td><td data-r="A regra que aplico">O destaque marca a palavra que a página defende, e só quando a página tem uma. Nunca por ser a última, nunca a mesma palavra em duas páginas, nunca em cima de uma palavra que a frase nega</td></tr>
+<tr><td data-r="O sinal"><strong>Sobretítulo em maiúsculas</strong></td><td data-r="Como aparece">Uma etiqueta pequena, em maiúsculas e espaçada, por cima de cada secção</td><td data-r="A regra que aplico">Um por página, o do topo, que orienta quem chega. Os outros só ficam se disserem alguma coisa que o título logo abaixo não diga. Nada de numerar secções que ninguém conta</td></tr>
+<tr><td data-r="O sinal"><strong>Fundo em creme ou bege</strong></td><td data-r="Como aparece">Paletas quentes e neutras usadas como atalho para parecer sofisticado</td><td data-r="A regra que aplico">Uma imagem, uma ideia, uma cor que não se repete noutra. Se duas imagens do mesmo site partilham a receita, uma delas não foi decidida</td></tr>
+<tr><td data-r="O sinal"><strong>Botões em cápsula iguais aos de toda a gente</strong></td><td data-r="Como aparece">Cantos muito redondos, a mesma altura e o mesmo peso de qualquer outro site gerado</td><td data-r="A regra que aplico">O raio dos cantos é uma decisão de marca, escrita uma vez numa variável e aplicada em todo o lado. Aqui são 8 px, e não há cápsulas</td></tr>
 </tbody></table></div>
-<p class="body">E aqui vai a primeira coisa em que não concordo com quem fez esta lista. <b>Estes quatro não são sinais de inteligência artificial. São a moda de 2026.</b> A serifa com a palavra destacada andava em revistas muito antes de haver modelos a escrever CSS, e o creme já era o atalho para parecer caro em 2019. Os modelos não inventaram isto, copiaram-no de nós, porque era o que estava à vista quando foram treinados.</p>
-<p class="body">A consequência é desagradável para quem gosta de listas. Daqui a um ano a lista é outra, e quem seguir esta à letra fica com um site datado na mesma, só que datado de 2026 em vez de datado de IA. A lista serve para uma pergunta só, e é a pergunta que faço a qualquer página que me chega à frente: <b>quantas destas escolhas foram escolhas?</b></p>
+<p class="body">E aqui vai a primeira coisa em que não concordo com quem fez esta lista. <strong>Estes quatro não são sinais de inteligência artificial. São a moda de 2026.</strong> A serifa com a palavra destacada andava em revistas muito antes de haver modelos a escrever CSS, e o creme já era o atalho para parecer caro em 2019. Os modelos não inventaram isto, copiaram-no de nós, porque era o que estava à vista quando foram treinados.</p>
+<p class="body">A consequência é desagradável para quem gosta de listas. Daqui a um ano a lista é outra, e quem seguir esta à letra fica com um site datado na mesma, só que datado de 2026 em vez de datado de IA. A lista serve para uma pergunta só, e é a pergunta que faço a qualquer página que me chega à frente: <strong>quantas destas escolhas foram escolhas?</strong></p>
 </div></div></section>
 <section class="section"><div class="container"><div class="prose">
 <h2 class="h2" id="a-maquina-de-apostas">Porque é que isto acontece: a máquina de apostas</h2>
@@ -1524,10 +1534,10 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <p class="body">Não é o modelo. O modelo actual mais capaz da Anthropic, o Claude Fable 5.2, lê um milhão de tokens de contexto de uma vez. Cabe lá o manual de marca inteiro, trinta capturas de ecrã de referências, o código do site e ainda sobra. Quem lhe dá três linhas vagas está a usar um por cento do que ele consegue ler, e depois acha o resultado fraco.</p>
 <p class="body">A mudança de hábito é esta: deixar de pedir e passar a dirigir. Quatro passos circulam nesta lista, por esta ordem, e nenhum deles é escrever um pedido melhor. Digo em cada um o que faço e o que não faço.</p>
 <ul class="deliver">
-<li><b>Gosto.</b> Juntar e organizar referências visuais antes de pedir a primeira linha de código. <b>Faço</b>, e descrevo como.</li>
-<li><b>Ferramentas.</b> Poucas, escolhidas, e só as que acrescentam uma capacidade que o modelo não tem. <b>Faço.</b></li>
-<li><b>Direcção.</b> Obrigar a três propostas estéticas diferentes antes de refinar qualquer uma. <b>Faço</b>, com um acrescento meu que é a parte que mais mudou os meus resultados.</li>
-<li><b>Afinação.</b> Pedir um painel de controlos dentro da página e mexer nos valores. <b>Não faço</b>, e a secção sete explica a razão.</li>
+<li><strong>Gosto.</strong> Juntar e organizar referências visuais antes de pedir a primeira linha de código. <strong>Faço</strong>, e descrevo como.</li>
+<li><strong>Ferramentas.</strong> Poucas, escolhidas, e só as que acrescentam uma capacidade que o modelo não tem. <strong>Faço.</strong></li>
+<li><strong>Direcção.</strong> Obrigar a três propostas estéticas diferentes antes de refinar qualquer uma. <strong>Faço</strong>, com um acrescento meu que é a parte que mais mudou os meus resultados.</li>
+<li><strong>Afinação.</strong> Pedir um painel de controlos dentro da página e mexer nos valores. <strong>Não faço</strong>, e a secção sete explica a razão.</li>
 </ul>
 </div></div></section>
 <section class="section section--panel"><div class="container"><div class="prose">
@@ -1540,15 +1550,15 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <section class="section"><div class="container"><div class="prose">
 <h2 class="h2" id="ferramentas">Dois: ferramentas, poucas e certas</h2>
 <p class="body">O instinto é instalar tudo. Vinte extensões, dez conjuntos de instruções, na esperança de que a quantidade compense a falta de método. Compensa ao contrário: quanto mais camadas de regras, mais o resultado volta para o meio, porque cada camada é mais uma opinião média a empurrar.</p>
-<p class="body">Duas categorias justificam o espaço que ocupam. As <b>regras de segurança</b>, que impedem margens tortas e hierarquias partidas, úteis a quem está a começar e dispensáveis à medida que o olho treina. E as <b>capacidades que o modelo não tem</b>, que é outra conversa: um modelo de texto não gera uma fotografia nem um vídeo, e ligar o editor a um gerador de imagem resolve o problema de ter um site bonito com fotografias de banco de imagens.</p>
+<p class="body">Duas categorias justificam o espaço que ocupam. As <strong>regras de segurança</strong>, que impedem margens tortas e hierarquias partidas, úteis a quem está a começar e dispensáveis à medida que o olho treina. E as <strong>capacidades que o modelo não tem</strong>, que é outra conversa: um modelo de texto não gera uma fotografia nem um vídeo, e ligar o editor a um gerador de imagem resolve o problema de ter um site bonito com fotografias de banco de imagens.</p>
 <p class="body">Uso o Higgsfield por essa razão, ligado ao editor por um conector. A imagem de capa deste artigo saiu dali, e a fotografia da página inicial deste site também passou por lá. Há um teste simples para saber se uma ferramenta está a ajudar ou a atrapalhar: peça a mesma página com ela ligada e desligada, e compare. Se não notar a diferença, desligue.</p>
 </div></div></section>
 <section class="section section--panel"><div class="container"><div class="prose">
 <h2 class="h2" id="direccao">Três: direcção, três propostas em vez de uma</h2>
 <p class="body">Este é o passo que mais muda o resultado e o que mais gente salta. Em vez de aceitar a primeira página que sair, o pedido exige três, com abordagens estéticas incompatíveis entre si, lado a lado. Não para refinar as três, mas para evitar a convergência precoce: a partir do momento em que existe uma página, tudo o que vem a seguir é uma variação dela.</p>
-<p class="body">O pedido tem três partes, e nenhuma é opcional. Primeiro, o que o negócio é e para quem. Segundo, as referências anexadas, com a instrução de as ler como padrão de qualidade e não como coisa para copiar. Terceiro, a exigência explícita de que as três sejam diferentes <b>entre si</b>, não três versões da mesma ideia com outra cor.</p>
+<p class="body">O pedido tem três partes, e nenhuma é opcional. Primeiro, o que o negócio é e para quem. Segundo, as referências anexadas, com a instrução de as ler como padrão de qualidade e não como coisa para copiar. Terceiro, a exigência explícita de que as três sejam diferentes <strong>entre si</strong>, não três versões da mesma ideia com outra cor.</p>
 <p class="body">Na prática, das três sai quase sempre uma segura, uma impessoal e uma com personalidade a mais. A que tem personalidade a mais costuma ter defeitos visíveis, um contraste mau, um selo mal colocado. É quase sempre a que vale a pena, porque os defeitos levam dez minutos a corrigir e a falta de carácter não se corrige nunca.</p>
-<p class="body">Aqui acrescento uma coisa minha, e é a que mais mudou os meus resultados. As três propostas não saem de ar livre: saem de um menu curto de tendências que mantenho, e cada tendência escolhida entra com uma <b>intensidade declarada</b>, de um a quatro. Um é um sussurro, quatro é a tendência a mandar na página. Um projecto leva duas ou três tendências, nunca mais, e a soma das intensidades tem tecto. É um orçamento de ousadia: se quero uma coisa a gritar, outra tem de baixar a voz.</p>
+<p class="body">Aqui acrescento uma coisa minha, e é a que mais mudou os meus resultados. As três propostas não saem de ar livre: saem de um menu curto de tendências que mantenho, e cada tendência escolhida entra com uma <strong>intensidade declarada</strong>, de um a quatro. Um é um sussurro, quatro é a tendência a mandar na página. Um projecto leva duas ou três tendências, nunca mais, e a soma das intensidades tem tecto. É um orçamento de ousadia: se quero uma coisa a gritar, outra tem de baixar a voz.</p>
 <p class="body">Isso não fica num documento à parte, fica escrito na própria página. Todas as páginas deste site, incluindo esta, trazem um atributo no corpo do documento com as tendências e a intensidade de cada uma. As de serviço levam uma combinação; os artigos levam outra, mais carregada no exagero tipográfico. Abra o código fonte desta página e está lá, à vista.</p>
 <p class="body">A razão de pôr isto na marcação em vez de o guardar na cabeça é simples: obriga a escolher antes e deixa prova depois. Daqui a seis meses, quando alguém perguntar porque é que o título é assim, a resposta não é «achei bonito», é um número que alguém pôs lá de propósito. É também a resposta ao problema do artigo inteiro: os quatro sinais não denunciam um site por existirem, denunciam um site quando ninguém consegue dizer porque é que estão lá.</p>
 </div></div></section>
@@ -1556,7 +1566,7 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="afinacao">Quatro: a afinação por painel, que eu não faço</h2>
 <p class="body">Escolhida a direcção, começa a parte lenta: sombras, espaçamentos, tamanhos, cor. Fazer isso por pedidos sucessivos em texto, «aumenta o título», «tira um bocado da sombra», «experimenta outro verde», é o caminho mais demorado que existe. Nisso toda a gente concorda.</p>
 <p class="body">A solução que anda a circular é pedir ao modelo um painel de controlos dentro da própria página, com botões e barras deslizantes ligados às variáveis de CSS, a mexer ao vivo. Paletas alternativas, altura do cabeçalho, raio dos cantos, profundidade das sombras, grão do fundo. Num caso que correu muito, o painel saiu com 101 controlos. É impressionante de ver.</p>
-<p class="body">Esta é a segunda coisa em que não concordo, e vou ser directo: <b>o painel é andaime caro.</b> Alguém tem de o construir, o que é trabalho que não vai para a página. Tem de sair antes de publicar, e esquecer isso é a maneira mais fácil de pôr no ar um site com uma barra de depuração a flutuar. E, acima de tudo, resolve um problema que quem sabe o que quer já não tem: com o CSS à frente, mudar um valor é abrir o ficheiro e mudar o valor. Mais depressa do que arrastar uma barra.</p>
+<p class="body">Esta é a segunda coisa em que não concordo, e vou ser directo: <strong>o painel é andaime caro.</strong> Alguém tem de o construir, o que é trabalho que não vai para a página. Tem de sair antes de publicar, e esquecer isso é a maneira mais fácil de pôr no ar um site com uma barra de depuração a flutuar. E, acima de tudo, resolve um problema que quem sabe o que quer já não tem: com o CSS à frente, mudar um valor é abrir o ficheiro e mudar o valor. Mais depressa do que arrastar uma barra.</p>
 <p class="body">Dito isto, tem um uso real, e é honesto reconhecer. Para quem não lê CSS, o painel é a diferença entre decidir e pedir a alguém que decida. E para mostrar quatro paletas a um cliente numa reunião, sem ter de preparar quatro versões, serve lindamente. Construo isso para uma reunião e apago a seguir. Não construo para mim.</p>
 <p class="body">O que faço em vez disso é mais aborrecido e mais rápido: as variáveis todas estão num sítio só, as medidas de referência estão escritas, e mexer numa é mexer numa linha. O sistema que descrevi acima, com as tendências e a intensidade, já faz o trabalho que o painel faria, com a diferença de ficar registado em vez de desaparecer quando se fecha o separador.</p>
 </div></div></section>
@@ -1565,9 +1575,9 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <p class="body">Em Portugal procuram «criar site com ia» cerca de 260 vezes por mês, com um custo por clique de 4,84 € nos anúncios. Esse preço por clique diz mais do que o volume: há quem pague bem para apanhar quem faz essa pesquisa, o que quer dizer que no fim dela há dinheiro.</p>
 <p class="body">Se está desse lado, três coisas que valem a pena saber antes de decidir.</p>
 <ul class="deliver">
-<li><b>Gerar deixou de ser o trabalho.</b> Uma página existir já não custa quase nada. O que custa é decidir o que ela diz, por que ordem, e porque é que alguém havia de confiar nela. Essa parte não tem modelo.</li>
-<li><b>O que parte não é o aspecto, é o que está por baixo.</b> O aspecto já sai bem sozinho. O que sai mal sem alguém a olhar é a indexação, a velocidade real em rede móvel, os dados estruturados coerentes com o texto e as ligações internas. Está tudo descrito no <a href="/seo/seo-tecnico/">SEO técnico</a>, e é o que decide se a página aparece ou não.</li>
-<li><b>Se quatro concorrentes usarem a mesma ferramenta sem direcção, ficam com quatro sites iguais.</b> Nessa rua, ter escolhido alguma coisa passa a ser a vantagem mais barata que existe.</li>
+<li><strong>Gerar deixou de ser o trabalho.</strong> Uma página existir já não custa quase nada. O que custa é decidir o que ela diz, por que ordem, e porque é que alguém havia de confiar nela. Essa parte não tem modelo.</li>
+<li><strong>O que parte não é o aspecto, é o que está por baixo.</strong> O aspecto já sai bem sozinho. O que sai mal sem alguém a olhar é a indexação, a velocidade real em rede móvel, os dados estruturados coerentes com o texto e as ligações internas. Está tudo descrito no <a href="/seo/seo-tecnico/">SEO técnico</a>, e é o que decide se a página aparece ou não.</li>
+<li><strong>Se quatro concorrentes usarem a mesma ferramenta sem direcção, ficam com quatro sites iguais.</strong> Nessa rua, ter escolhido alguma coisa passa a ser a vantagem mais barata que existe.</li>
 </ul>
 <p class="body">É assim que trabalho os sites que faço, e está descrito na página de <a href="/criacao-de-sites/">criação de sites</a>. Os que estão no ar, com o que cada um rendeu, estão nos <a href="/casos/">casos</a>. E se quiser uma leitura do que tem hoje antes de mexer em alguma coisa, o <a href="/diagnostico/">teste de diagnóstico</a> dá uma estimativa de prazo e de preço em dois minutos, sem pedir email para mostrar o resultado.</p>
 </div></div></section>
@@ -1576,10 +1586,10 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <p class="body">Digo de onde vem cada número, para poder confirmar sem depender de mim.</p>
 <ul class="deliver">
 
-<li><b>As 260 pesquisas por mês e o custo por clique de 4,84 €</b> para «criar site com ia» em Portugal foram medidos no Mangools a 15 de Novembro de 2026. A mesma pesquisa mostra oito resultados orgânicos, metade deles brasileiros.</li>
-<li><b>O milhão de tokens de contexto do Claude Fable 5.2</b> está na documentação da Anthropic para quem usa a API: <a href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener nofollow">platform.claude.com</a>.</li>
-<li><b>O método dos quatro passos</b> não é meu. Anda a circular entre quem desenha interfaces com estas ferramentas. Concordo com a maior parte, trabalho assim há meses, e as duas partes de que discordo estão assinaladas no texto: a lista dos quatro sinais é moda de 2026 e não impressão digital de IA, e o painel de afinação é andaime que não compensa a quem já lê CSS.</li>
-<li><b>O menu de tendências com intensidade declarada</b> é meu, e a prova está na marcação de todas as páginas deste site, no atributo do corpo do documento. Não o vendo como produto nem lhe chamo nada: é a forma como trabalho.</li>
+<li><strong>As 260 pesquisas por mês e o custo por clique de 4,84 €</strong> para «criar site com ia» em Portugal foram medidos no Mangools a 15 de Novembro de 2026. A mesma pesquisa mostra oito resultados orgânicos, metade deles brasileiros.</li>
+<li><strong>O milhão de tokens de contexto do Claude Fable 5.2</strong> está na documentação da Anthropic para quem usa a API: <a href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener nofollow">platform.claude.com</a>.</li>
+<li><strong>O método dos quatro passos</strong> não é meu. Anda a circular entre quem desenha interfaces com estas ferramentas. Concordo com a maior parte, trabalho assim há meses, e as duas partes de que discordo estão assinaladas no texto: a lista dos quatro sinais é moda de 2026 e não impressão digital de IA, e o painel de afinação é andaime que não compensa a quem já lê CSS.</li>
+<li><strong>O menu de tendências com intensidade declarada</strong> é meu, e a prova está na marcação de todas as páginas deste site, no atributo do corpo do documento. Não o vendo como produto nem lhe chamo nada: é a forma como trabalho.</li>
 </ul>
 <p class="body">Uma nota final sobre a honestidade deste artigo: a capa foi gerada, o texto não. Se um dia inverter essa ordem, digo na página.</p>
 </div></div></section>

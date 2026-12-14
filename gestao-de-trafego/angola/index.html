@@ -180,12 +180,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -221,7 +221,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -282,7 +283,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -596,7 +598,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -655,7 +658,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -750,7 +754,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -777,7 +783,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -851,11 +857,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -918,7 +925,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1191,10 +1199,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1499,8 +1509,8 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <section class="section section--panel" id="porque-o-seo-nao-chega"><div class="container"><div class="prose"><p class="eyebrow">O contexto</p><h2 class="h2">Porque o SEO sozinho não chega em Angola</h2><p class="body">Há quem venda SEO em Angola como se fosse Portugal. Não é. Segundo o fórum ANGOTIC de Junho de 2026, a internet chega a cerca de 48 por cento da população, quase toda por telemóvel, com mais de 28 milhões de assinaturas móveis. As pessoas estão em linha, mas pesquisam pouco no Google e muito no Facebook, no Instagram e no WhatsApp. Quando ponho uma palavra-chave angolana numa ferramenta de pesquisa de termos, a resposta é quase sempre a mesma: sem dados.</p><p class="body">Sem volume, o SEO demora meses a dar o que uma campanha paga dá na primeira semana. Por isso não o vendo como motor de crescimento em Angola. Faço SEO de base, que é outra coisa: um site que abre depressa numa rede móvel, páginas que respondem ao que a pessoa quer saber, e um Perfil de Empresa no Google com morada, horário e WhatsApp. Isso faz as campanhas converterem melhor. Não substitui as campanhas.</p></div></div></section>
 <section class="section"><div class="container"><div class="prose"><p class="eyebrow">Primeiro</p><h2 class="h2">Meta Ads em Angola: onde estão as pessoas</h2><p class="body">As estimativas de audiência da própria Meta, reunidas pela NapoleonCat, apontam para mais de 6 milhões de utilizadores do Facebook em Angola em 2026 e cerca de 1,2 milhões no Instagram, a maioria entre os 25 e os 34 anos. É aqui que começa quase tudo o que faço para Angola.</p><p class="body">Escolho o público por cidade ou por distância, de Luanda a Benguela, do Huambo ao Lubango, e por interesses e hábitos. Os criativos são em português, com referências locais, e os anúncios levam ao WhatsApp, porque é onde o angolano responde. Em vez de formulários, uso campanhas de mensagens, com duas ou três perguntas no início para separar o contacto sério do curioso. Cada contacto custa, em regra, menos do que em Portugal, mas chegam mais contactos de pouca qualidade, e separar os bons é metade do trabalho.</p></div></div></section>
 <section class="section section--panel"><div class="container"><div class="prose"><p class="eyebrow">Segundo</p><h2 class="h2">Google Ads em Angola: pouco volume, muita intenção</h2><p class="body">O Google em Angola tem poucas pesquisas, mas as que existem valem. Quem escreve "importação de viaturas Luanda", "clínica dentária Talatona" ou "escola internacional Luanda" sabe o que quer. Monto campanhas de pesquisa pequenas e controladas, só com os termos que as pessoas escrevem de facto, e evito campanhas automáticas que gastam o orçamento em pesquisas que ninguém faz.</p><p class="body">O YouTube é o segundo uso do Google em Angola que compensa: vídeo curto, em português, para dar a conhecer uma marca antes da campanha de mensagens no Facebook. Em sectores B2B, como construção, logística, saúde privada, educação, imobiliário e serviços a empresas, é muitas vezes o Google que traz o primeiro contacto grande do ano.</p></div></div></section>
-<section class="section"><div class="container"><div class="prose"><p class="eyebrow">Para quem</p><h2 class="h2">Três situações em que isto faz sentido</h2></div><ul class="deliver"><li><b>Negócio angolano que quer clientes em Angola</b>: clínica, escola, loja, restaurante, construtora, consultora. Campanhas locais, contactos no WhatsApp, relatório mensal simples.</li><li><b>Empresa portuguesa com operação ou clientes em Angola</b>: exportação, consultoria, formação, tecnologia. Uma conta de anúncios, dois mercados, uma só pessoa a gerir.</li><li><b>Angolano com negócio em Portugal e clientes em Angola</b>: a facturação fica onde for mais simples, em euros ou em kwanzas, e a campanha corre lá.</li></ul></div></section>
-<section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Gestão a partir de Portugal, sem truques</h2></header><ul class="deliver"><li><b>Diagnóstico</b>: o que vende, para quem, onde, e o que já tentou. Uma hora, por videochamada. Os valores do teste de diagnóstico deste site são para o mercado português; para Angola, o preço é estudado caso a caso, depois desta conversa.</li><li><b>Conta de anúncios</b>: criada em nome do seu negócio, para a conta e o histórico ficarem seus. O orçamento de anúncios é pago directamente às plataformas ou adiantado por mim e refacturado, em euros ou em kwanzas.</li><li><b>Teste</b>: duas a quatro semanas com dois ou três públicos e vários criativos. Só depois fixo o orçamento mensal.</li><li><b>Medição</b>: custo por contacto que vale a pena, não por clique. Pixel da Meta, ligação de conversões e etiquetas no WhatsApp.</li><li><b>Relatório mensal</b>: uma página, em português claro, com o que gastou, o que entrou e o que muda no mês seguinte.</li><li><b>Base do site</b>: velocidade em rede móvel, páginas de destino e Perfil de Empresa no Google. SEO de base, não SEO de volume.</li></ul></div></section>
+<section class="section"><div class="container"><div class="prose"><p class="eyebrow">Para quem</p><h2 class="h2">Três situações em que isto faz sentido</h2></div><ul class="deliver"><li><strong>Negócio angolano que quer clientes em Angola</strong>: clínica, escola, loja, restaurante, construtora, consultora. Campanhas locais, contactos no WhatsApp, relatório mensal simples.</li><li><strong>Empresa portuguesa com operação ou clientes em Angola</strong>: exportação, consultoria, formação, tecnologia. Uma conta de anúncios, dois mercados, uma só pessoa a gerir.</li><li><strong>Angolano com negócio em Portugal e clientes em Angola</strong>: a facturação fica onde for mais simples, em euros ou em kwanzas, e a campanha corre lá.</li></ul></div></section>
+<section class="section section--panel"><div class="container"><header class="section__head"><p class="eyebrow">Como funciona</p><h2 class="h2">Gestão a partir de Portugal, sem truques</h2></header><ul class="deliver"><li><strong>Diagnóstico</strong>: o que vende, para quem, onde, e o que já tentou. Uma hora, por videochamada. Os valores do teste de diagnóstico deste site são para o mercado português; para Angola, o preço é estudado caso a caso, depois desta conversa.</li><li><strong>Conta de anúncios</strong>: criada em nome do seu negócio, para a conta e o histórico ficarem seus. O orçamento de anúncios é pago directamente às plataformas ou adiantado por mim e refacturado, em euros ou em kwanzas.</li><li><strong>Teste</strong>: duas a quatro semanas com dois ou três públicos e vários criativos. Só depois fixo o orçamento mensal.</li><li><strong>Medição</strong>: custo por contacto que vale a pena, não por clique. Pixel da Meta, ligação de conversões e etiquetas no WhatsApp.</li><li><strong>Relatório mensal</strong>: uma página, em português claro, com o que gastou, o que entrou e o que muda no mês seguinte.</li><li><strong>Base do site</strong>: velocidade em rede móvel, páginas de destino e Perfil de Empresa no Google. SEO de base, não SEO de volume.</li></ul></div></section>
 <section class="section"><div class="container"><div class="prose"><p class="eyebrow">Também</p><h2 class="h2">Precisa de uma app, não só de anúncios?</h2><p class="body">Para marcações, pedidos ou entregas, muitas vezes o que falta é uma app no bolso do cliente. Construo a app completa, front-end e back-end, e trato da submissão no Google Play, onde estão 8 em cada 10 telemóveis em Angola. Veja a página de <a href="/criacao-de-sites/apps-android-angola/">apps Android para negócios em Angola</a>.</p></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Ver também</h2></header><div class="related"><a href="/criacao-de-sites/apps-android-angola/">Apps Android em Angola</a><a href="/gestao-de-trafego/meta-ads/">Meta Ads</a><a href="/gestao-de-trafego/google-ads/">Google Ads</a><a href="/gestao-de-trafego/">Gestão de tráfego</a><a href="/criacao-de-sites/">Criação de sites</a><a href="/diagnostico/">Teste de diagnóstico</a></div></div></section>
 <section class="section"><div class="container"><header class="section__head"><h2 class="h2">Perguntas frequentes</h2></header><div class="faq"><details><summary>O SEO funciona em Angola?</summary><div class="a"><p>Funciona pouco e devagar. O volume de pesquisas no Google em Angola é baixo e as ferramentas de palavras-chave quase não devolvem dados para o país. Faço SEO de base, para o site carregar bem em rede móvel e converter, mas o que traz contactos em Angola são os anúncios no Facebook, no Instagram e no Google.</p></div></details><details><summary>Posso pagar em kwanzas?</summary><div class="a"><p>Sim. A gestão pode ser facturada em kwanzas ou em euros, como preferir. O orçamento de anúncios é pago directamente às plataformas, com um cartão do cliente, ou adiantado por mim e refacturado, consoante o que ficar combinado no diagnóstico.</p></div></details><details><summary>Quanto custa a gestão de anúncios em Angola?</summary><div class="a"><p>Não há tabela. Os valores que aparecem no teste de diagnóstico e nas outras páginas deste site são para o mercado português. Para Angola, faço um estudo caso a caso, com base no sector, nas cidades, no orçamento de anúncios e no trabalho de criativos e de triagem que a campanha pede. O preço fechado sai depois do diagnóstico, em euros ou em kwanzas.</p></div></details><details><summary>Quanto devo investir por mês em anúncios em Angola?</summary><div class="a"><p>Os custos por resultado em Angola são, em regra, mais baixos do que em Portugal, mas chegam mais contactos de pouca qualidade. Começo com um orçamento de teste de duas a quatro semanas e só depois fixo o valor mensal, com base no custo real por contacto que vale a pena.</p></div></details><details><summary>Trabalha com empresas fora de Luanda?</summary><div class="a"><p>Sim. Benguela, Huambo, Lubango, Cabinda ou qualquer província com público no Facebook e no Instagram. As campanhas são dirigidas por cidade ou por distância, e o acompanhamento é feito à distância, por WhatsApp e videochamada.</p></div></details><details><summary>Preciso de um site para anunciar em Angola?</summary><div class="a"><p>Não para começar. Muitas campanhas em Angola convertem directamente para o WhatsApp. Um site rápido e simples ajuda a dar confiança e a medir melhor, e posso construir um quando se justificar.</p></div></details></div></div></section>

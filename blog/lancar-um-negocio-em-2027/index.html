@@ -180,12 +180,12 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 
 /* ---------- Entradas em scroll ----------
    So actuam se o JS correr. Sem JS, tudo fica visivel. */
-.js .reveal{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .reveal.is-in{opacity:1;transform:none}
-.js .stagger>*{opacity:0;transform:translateY(16px);
-  transition:opacity .75s var(--ease),transform .75s var(--ease)}
-.js .stagger.is-in>*{opacity:1;transform:none}
+.js .reveal{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .reveal.is-in{transform:none}
+.js .stagger>*{transform:translateY(16px);
+  transition:transform .75s var(--ease)}
+.js .stagger.is-in>*{transform:none}
 .js .stagger.is-in>*:nth-child(2){transition-delay:.07s}
 .js .stagger.is-in>*:nth-child(3){transition-delay:.14s}
 .js .stagger.is-in>*:nth-child(4){transition-delay:.21s}
@@ -221,7 +221,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 /* Ao descer a pagina o nome escreve-se para fora e fica so a marca; ao voltar ao topo volta a escrever-se. */
 .is-rolado .nav__brand span{max-width:0;clip-path:inset(-.4em 100% -.4em 0);opacity:0}
 @media (prefers-reduced-motion:reduce){.nav__brand span{transition:none}.is-rolado .nav__brand span{max-width:12ch;clip-path:inset(-.4em -.2em -.4em 0);opacity:1}}
-.nav__brand span b{font-weight:400;color:var(--red)}
+.nav__brand span b,
+.nav__brand span strong{font-weight:400;color:var(--red)}
 .nav__links{display:flex;gap:1.5rem;align-items:center}
 .nav__links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);text-decoration:none;transition:color .18s var(--ease)}
 .nav__links a:hover{color:var(--red)}
@@ -282,7 +283,8 @@ p a:not(.btn):hover{color:var(--red);text-decoration-color:var(--red)}
 }
 /* prova logo a seguir aos botões: um resultado já publicado em /casos/ */
 .hero__prova{margin:.95rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink);max-width:46ch}
-.hero__prova b{color:var(--red);font-weight:600}
+.hero__prova b,
+.hero__prova strong{color:var(--red);font-weight:600}
 .hero__prova a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(225,37,27,.45);white-space:nowrap}
 /* telemóvel: a cara aparece no primeiro ecrã, sem empurrar os botões para baixo */
 .hero__quem{display:none}
@@ -596,7 +598,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
   border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem);overflow:hidden}
 .diagrama__ref{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 .25rem;
   font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.diagrama__ref b{font-weight:500;color:var(--ink)}
+.diagrama__ref b,
+.diagrama__ref strong{font-weight:500;color:var(--ink)}
 .diagrama__svg{display:block;width:100%;height:auto;max-width:30rem;margin-inline:auto}
 .diagrama__svg .placa{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .diagrama__svg .placa--topo{fill:rgba(225,37,27,.06);stroke:var(--red)}
@@ -655,7 +658,8 @@ div.proof .stat:hover .stat__v{transform:translateY(-2px)}
 [data-dm*="maximalismo-asterisco:"] .dm-bloco-cor{background:var(--red);color:#fff;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-dm*="maximalismo-asterisco:"] .dm-fantasma{position:absolute;right:-.12em;top:-.2em;font-family:var(--serif);font-size:clamp(7rem,24vw,24rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(5,5,5,.28);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
 [data-dm*="maximalismo-asterisco:"] .dm-contador{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.4rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-[data-dm*="maximalismo-asterisco:"] .dm-contador b{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
+[data-dm*="maximalismo-asterisco:"] .dm-contador b,
+[data-dm*="maximalismo-asterisco:"] .dm-contador strong{font-family:var(--serif);font-weight:400;font-size:2.4rem;letter-spacing:-.02em;color:var(--ink);line-height:1;margin-right:.35rem;vertical-align:-.1em}
 [data-dm*="maximalismo-asterisco:"] .section__head .h2{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__title{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.03em;max-width:none}
 [data-dm*="maximalismo-asterisco:"] .post--destaque .post__meta time{font-family:var(--serif);font-size:2rem;letter-spacing:-.02em;text-transform:none;line-height:1}
@@ -750,7 +754,9 @@ p a:not(.btn):hover,
 .album__btn:hover,
 .cookies__text a:hover,
 #servicos .card:hover .card__tag,
-#servicos .card:hover .card__more{color:var(--red-txt)}
+#servicos .card:hover .card__more,
+.hero__prova strong,
+.nav__brand span strong{color:var(--red-txt)}
 .tag--accent{border-color:rgba(255,106,95,.45)}
 .hero__prova a{border-bottom-color:rgba(255,106,95,.55)}
 .hero__trust li::before{background:var(--red-txt)}
@@ -777,7 +783,7 @@ p a:not(.btn):hover,
 }
 
 /* --- 4. Pecas que tinham branco fixo e nao seguem os tokens -------------- */
-.nav{background:rgba(31,32,35,.90);border-bottom:1px solid var(--line)}
+.nav{background:#1f2023;border-bottom:1px solid var(--line)}
 .dock{background:rgba(31,32,35,.96);border-top:1px solid var(--line)}
 .skip-link{background:var(--red);color:#fff}
 .band{background:#121316;border:1px solid var(--line)}
@@ -851,11 +857,12 @@ p a:not(.btn):hover,
    Fica a seguir ao botao, num cartao com borda a tracejado, para nao competir
    com ele e para se perceber que e outra coisa e nao outro botao. */
 .oferta{margin-top:1.1rem;padding:1rem 1.1rem 1.1rem;border:1px dashed var(--line);
-  border-radius:var(--r);background:rgba(255,255,255,.03)}
+  border-radius:var(--r);background:#26272a}
 .oferta__tit{margin:0 0 .35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red-txt)}
 .oferta__txt{margin:0 0 .8rem;font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
-.oferta__txt b{color:var(--ink);font-weight:600}
+.oferta__txt b,
+.oferta__txt strong{color:var(--ink);font-weight:600}
 .oferta__accao{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;font-size:.9rem}
 .oferta__accao a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);
   transition:color .18s var(--ease),border-color .18s var(--ease)}
@@ -918,7 +925,8 @@ p a:not(.btn):hover,
 .deliver li{position:relative;min-width:0;padding-left:1.4rem;font-size:1.0625rem;line-height:1.65;color:var(--mute);overflow-wrap:anywhere}
 /* marcador: hexagono pequeno em vez do traco (pedido do Mauro a 27/10/2026) */
 .deliver li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:8px;background:var(--red);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%)}
-.deliver li b{color:var(--ink);font-weight:600}
+.deliver li b,
+.deliver li strong{color:var(--ink);font-weight:600}
 
 /* Ligacoes para outras paginas */
 .related{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.4rem,2.6vw,1.9rem)}
@@ -1191,10 +1199,12 @@ div.proof .stat{background:var(--paper);padding:clamp(1.4rem,2.4vw,1.8rem)}
   .quadro--cartoes td::before{content:attr(data-r);display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:.2rem}
   .quadro--cartoes td:first-child{white-space:normal;min-width:0;font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
   .quadro--cartoes td:first-child::before{display:none}
-  .quadro--cartoes td:first-child b{font-weight:400}
+  .quadro--cartoes td:first-child b,
+  .quadro--cartoes td:first-child strong{font-weight:400}
   .quadro--par td:first-child{font-family:var(--ui);font-weight:400;font-size:1rem;line-height:1.55;letter-spacing:0;padding-bottom:0;border-bottom:0}
   .quadro--par td:first-child::before{display:block}
-  .quadro--par td:first-child b{font-weight:600}
+  .quadro--par td:first-child b,
+  .quadro--par td:first-child strong{font-weight:600}
 }
 
 /* A primeira coluna de um quadro leva white-space:nowrap, para uma data ou um
@@ -1510,11 +1520,11 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="calendario">O calendário de três meses</h2>
 <p class="body">Esta é a ordem, e a coluna da direita é a razão de ser esta e não outra. Serve para abrir em Janeiro, e encosta tudo o que tem espera para o início.</p>
 <div class="quadro-wrap"><table class="quadro quadro--cartoes"><thead><tr><th>Quando</th><th>O que se trata</th><th>Porque é que vem aqui</th></tr></thead><tbody>
-<tr><td data-r="Quando"><b>Novembro</b></td><td data-r="O que se trata">Decidir o nome, verificar a marca e o domínio, tratar da empresa e da contabilidade</td><td data-r="Porque é que vem aqui">É a peça com mais coisas penduradas. O NIF entra na facturação, nos contratos, no perfil do Google e nos dados fiscais do site</td></tr>
-<tr><td data-r="Quando"><b>Dezembro</b></td><td data-r="O que se trata">Site no ar, medição montada, perfil de empresa no Google submetido à verificação</td><td data-r="Porque é que vem aqui">A verificação do perfil tem tempos que ninguém controla. Submeter em Dezembro é chegar a Janeiro com ele aprovado</td></tr>
-<tr><td data-r="Quando"><b>Dezembro</b></td><td data-r="O que se trata">As primeiras páginas de conteúdo publicadas</td><td data-r="Porque é que vem aqui">O SEO conta tempo desde a publicação. Cada semana que espera é uma semana que se soma no fim</td></tr>
-<tr><td data-r="Quando"><b>Janeiro</b></td><td data-r="O que se trata">Abertura, anúncios ligados, primeiros clientes</td><td data-r="Porque é que vem aqui">Os anúncios são o único canal que dá visitas no dia um, e só fazem sentido com a medição já a funcionar</td></tr>
-<tr><td data-r="Quando"><b>Fevereiro e Março</b></td><td data-r="O que se trata">Automatizar o que já se percebeu que se repete</td><td data-r="Porque é que vem aqui">Automatizar antes de haver repetição é desenhar no escuro. Ao segundo mês já se sabe o que dói</td></tr>
+<tr><td data-r="Quando"><strong>Novembro</strong></td><td data-r="O que se trata">Decidir o nome, verificar a marca e o domínio, tratar da empresa e da contabilidade</td><td data-r="Porque é que vem aqui">É a peça com mais coisas penduradas. O NIF entra na facturação, nos contratos, no perfil do Google e nos dados fiscais do site</td></tr>
+<tr><td data-r="Quando"><strong>Dezembro</strong></td><td data-r="O que se trata">Site no ar, medição montada, perfil de empresa no Google submetido à verificação</td><td data-r="Porque é que vem aqui">A verificação do perfil tem tempos que ninguém controla. Submeter em Dezembro é chegar a Janeiro com ele aprovado</td></tr>
+<tr><td data-r="Quando"><strong>Dezembro</strong></td><td data-r="O que se trata">As primeiras páginas de conteúdo publicadas</td><td data-r="Porque é que vem aqui">O SEO conta tempo desde a publicação. Cada semana que espera é uma semana que se soma no fim</td></tr>
+<tr><td data-r="Quando"><strong>Janeiro</strong></td><td data-r="O que se trata">Abertura, anúncios ligados, primeiros clientes</td><td data-r="Porque é que vem aqui">Os anúncios são o único canal que dá visitas no dia um, e só fazem sentido com a medição já a funcionar</td></tr>
+<tr><td data-r="Quando"><strong>Fevereiro e Março</strong></td><td data-r="O que se trata">Automatizar o que já se percebeu que se repete</td><td data-r="Porque é que vem aqui">Automatizar antes de haver repetição é desenhar no escuro. Ao segundo mês já se sabe o que dói</td></tr>
 </tbody></table></div>
 <p class="body">Se tiver menos de três meses, a ordem continua a mesma e o que sai é o conteúdo, não a medição. É quase sempre a escolha certa: sem medição, o dinheiro dos anúncios desaparece sem deixar rasto.</p>
 </div></div></section>
@@ -1528,10 +1538,10 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="nome">O nome, o domínio e o que se verifica antes de decidir</h2>
 <p class="body">Um nome fica escolhido em meia hora e vive dez anos. Antes de o dar como escolhido, há quatro verificações rápidas, e fazer as quatro custa uma tarde.</p>
 <ul class="deliver">
-<li><b>O domínio .pt está livre?</b> Para um negócio português, o .pt vale mais do que o .com. Se o .pt estiver tomado e o nome for mesmo esse, a alternativa é um nome composto, não um domínio estranho.</li>
-<li><b>A marca está registada por outra pessoa?</b> Uma pesquisa no instituto da propriedade industrial evita descobrir isto depois de ter a montra feita.</li>
-<li><b>Os nomes nas redes estão livres?</b> Ter o mesmo nome em todo o lado vale mais do que o nome perfeito num sítio só.</li>
-<li><b>O nome já significa outra coisa no Google?</b> Se a primeira página de resultados do nome já está ocupada por outra coisa, vai passar anos a competir com ela.</li>
+<li><strong>O domínio .pt está livre?</strong> Para um negócio português, o .pt vale mais do que o .com. Se o .pt estiver tomado e o nome for mesmo esse, a alternativa é um nome composto, não um domínio estranho.</li>
+<li><strong>A marca está registada por outra pessoa?</strong> Uma pesquisa no instituto da propriedade industrial evita descobrir isto depois de ter a montra feita.</li>
+<li><strong>Os nomes nas redes estão livres?</strong> Ter o mesmo nome em todo o lado vale mais do que o nome perfeito num sítio só.</li>
+<li><strong>O nome já significa outra coisa no Google?</strong> Se a primeira página de resultados do nome já está ocupada por outra coisa, vai passar anos a competir com ela.</li>
 </ul>
 <p class="body">Esta tarde de verificações é a intervenção com melhor relação entre custo e estrago evitado de toda esta lista.</p>
 </div></div></section>
@@ -1539,11 +1549,11 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="site">O site, e o que tem de ter no dia um</h2>
 <p class="body">Um site de lançamento não precisa de ser grande. Precisa de responder a quem chega e de estar legível para quem o vai indexar. O mínimo que entrego num lançamento é este.</p>
 <ul class="deliver">
-<li><b>Uma página por serviço ou por produto</b>, cada uma a dizer para quem é, o que inclui e como funciona o preço. Uma página que fala de tudo não aparece em pesquisa nenhuma.</li>
-<li><b>Resposta no primeiro parágrafo</b>, sem introdução. É o que entra nas respostas de IA e é também o que convence uma pessoa a continuar.</li>
-<li><b>Medição montada antes de haver visitas</b>, com os contactos contados: formulário, telefone, WhatsApp. Sem isto, os anúncios de Janeiro são dinheiro sem recibo.</li>
-<li><b>A parte técnica arrumada</b>: velocidade real em rede móvel, indexação, dados estruturados coerentes com o texto. Está descrita em <a href="/seo/seo-tecnico/">SEO técnico</a>.</li>
-<li><b>Textos em português europeu</b>, escritos para o mercado onde vai vender. Parece um detalhe e é a primeira coisa que denuncia um site montado à pressa.</li>
+<li><strong>Uma página por serviço ou por produto</strong>, cada uma a dizer para quem é, o que inclui e como funciona o preço. Uma página que fala de tudo não aparece em pesquisa nenhuma.</li>
+<li><strong>Resposta no primeiro parágrafo</strong>, sem introdução. É o que entra nas respostas de IA e é também o que convence uma pessoa a continuar.</li>
+<li><strong>Medição montada antes de haver visitas</strong>, com os contactos contados: formulário, telefone, WhatsApp. Sem isto, os anúncios de Janeiro são dinheiro sem recibo.</li>
+<li><strong>A parte técnica arrumada</strong>: velocidade real em rede móvel, indexação, dados estruturados coerentes com o texto. Está descrita em <a href="/seo/seo-tecnico/">SEO técnico</a>.</li>
+<li><strong>Textos em português europeu</strong>, escritos para o mercado onde vai vender. Parece um detalhe e é a primeira coisa que denuncia um site montado à pressa.</li>
 </ul>
 <p class="body">A forma como monto isto está em <a href="/criacao-de-sites/">criação de sites</a>, e o teste de <a href="/diagnostico/">diagnóstico</a> dá uma estimativa de prazo e de preço em dois minutos, sem pedir email para mostrar o resultado.</p>
 </div></div></section>
@@ -1569,10 +1579,10 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="loja-app-site">Loja online, aplicação, ou só site</h2>
 <p class="body">Em Portugal procuram «criar loja online» cerca de 300 vezes por mês, com um custo por clique de 8,35 € nos anúncios. Esse preço por clique diz tudo: há muita gente a pagar bem para apanhar quem faz essa pesquisa, o que quer dizer que no fim dela há dinheiro. Também quer dizer que muita dessa gente vai acabar com uma loja de que não precisava.</p>
 <div class="quadro-wrap"><table class="quadro quadro--cartoes"><thead><tr><th>Se o negócio é</th><th>O que faz sentido</th><th>O que costuma correr mal</th></tr></thead><tbody>
-<tr><td data-r="Se o negócio é"><b>Serviços</b>, com orçamento ou marcação</td><td data-r="O que faz sentido">Site com uma página por serviço e marcação online</td><td data-r="O que costuma correr mal">Montar uma loja para vender pacotes que ninguém compra sem falar antes</td></tr>
-<tr><td data-r="Se o negócio é"><b>Produto com stock</b> e expedição</td><td data-r="O que faz sentido">Loja online, com a ficha de produto bem feita e os dados coerentes</td><td data-r="O que costuma correr mal">Catálogo enorme no dia um, em vez dos vinte produtos que vendem</td></tr>
-<tr><td data-r="Se o negócio é"><b>Uso repetido</b>, com notificações ou sem rede</td><td data-r="O que faz sentido">Aplicação, depois de o site provar que há procura</td><td data-r="O que costuma correr mal">Começar pela aplicação porque fica bem no discurso</td></tr>
-<tr><td data-r="Se o negócio é"><b>Local</b>, com atendimento presencial</td><td data-r="O que faz sentido">Site pequeno e perfil de empresa no Google impecável</td><td data-r="O que costuma correr mal">Investir em redes sociais com o perfil do Google por reclamar</td></tr>
+<tr><td data-r="Se o negócio é"><strong>Serviços</strong>, com orçamento ou marcação</td><td data-r="O que faz sentido">Site com uma página por serviço e marcação online</td><td data-r="O que costuma correr mal">Montar uma loja para vender pacotes que ninguém compra sem falar antes</td></tr>
+<tr><td data-r="Se o negócio é"><strong>Produto com stock</strong> e expedição</td><td data-r="O que faz sentido">Loja online, com a ficha de produto bem feita e os dados coerentes</td><td data-r="O que costuma correr mal">Catálogo enorme no dia um, em vez dos vinte produtos que vendem</td></tr>
+<tr><td data-r="Se o negócio é"><strong>Uso repetido</strong>, com notificações ou sem rede</td><td data-r="O que faz sentido">Aplicação, depois de o site provar que há procura</td><td data-r="O que costuma correr mal">Começar pela aplicação porque fica bem no discurso</td></tr>
+<tr><td data-r="Se o negócio é"><strong>Local</strong>, com atendimento presencial</td><td data-r="O que faz sentido">Site pequeno e perfil de empresa no Google impecável</td><td data-r="O que costuma correr mal">Investir em redes sociais com o perfil do Google por reclamar</td></tr>
 </tbody></table></div>
 <p class="body">A pergunta que uso para decidir é esta: o que é que o cliente faz a seguir a ficar convencido? Se é falar consigo, não precisa de loja. Se é pagar e receber uma caixa, precisa. Se é usar uma coisa todos os dias com o telefone no bolso, talvez precise de aplicação, e mesmo aí compensa provar a procura com um site primeiro. Sobre aplicações, escrevi a partir de um caso concreto em <a href="/criacao-de-sites/apps-android-angola/">apps Android em Angola</a>.</p>
 </div></div></section>
@@ -1580,13 +1590,13 @@ main[data-dm*="maximalismo-asterisco:"] ::selection{background:var(--red);color:
 <h2 class="h2" id="como-ajudo">Em que frentes entro</h2>
 <p class="body">Não faço tudo, e a parte útil disto é dizer onde entro e onde não entro.</p>
 <ul class="deliver">
-<li><b>Estrutura e burocracia.</b> Oriento a sequência e digo o que tratar primeiro para nada ficar bloqueado. A papelada é feita por si ou pelo seu contabilista; o que trago é a ordem e o acompanhamento.</li>
-<li><b>Nome, domínio e verificações.</b> Faço as quatro verificações antes de decidir, e digo com franqueza quando um nome vai dar problemas.</li>
-<li><b>Site e medição.</b> Construo, e construo para ser indexado e medido desde o primeiro dia, não para ficar bonito numa captura de ecrã.</li>
-<li><b>Presença e SEO.</b> Perfil de empresa no Google, estrutura de páginas, e as primeiras páginas de conteúdo escritas para quem procura.</li>
-<li><b>Tráfego pago.</b> Montagem da medição, campanhas pequenas e leitura semanal, com os números à vista.</li>
-<li><b>Automações.</b> Depois de haver repetição, nunca antes.</li>
-<li><b>Gestão do projecto.</b> É o que faço em todas as frentes ao mesmo tempo: manter a ordem, avisar do que está a atrasar e dizer o que fica para depois.</li>
+<li><strong>Estrutura e burocracia.</strong> Oriento a sequência e digo o que tratar primeiro para nada ficar bloqueado. A papelada é feita por si ou pelo seu contabilista; o que trago é a ordem e o acompanhamento.</li>
+<li><strong>Nome, domínio e verificações.</strong> Faço as quatro verificações antes de decidir, e digo com franqueza quando um nome vai dar problemas.</li>
+<li><strong>Site e medição.</strong> Construo, e construo para ser indexado e medido desde o primeiro dia, não para ficar bonito numa captura de ecrã.</li>
+<li><strong>Presença e SEO.</strong> Perfil de empresa no Google, estrutura de páginas, e as primeiras páginas de conteúdo escritas para quem procura.</li>
+<li><strong>Tráfego pago.</strong> Montagem da medição, campanhas pequenas e leitura semanal, com os números à vista.</li>
+<li><strong>Automações.</strong> Depois de haver repetição, nunca antes.</li>
+<li><strong>Gestão do projecto.</strong> É o que faço em todas as frentes ao mesmo tempo: manter a ordem, avisar do que está a atrasar e dizer o que fica para depois.</li>
 </ul>
 <p class="body">Trabalho sem avença obrigatória e com âmbito escrito antes de começar. Se vai lançar em 2027, o <a href="/diagnostico/">teste de diagnóstico</a> dá uma estimativa de prazo e de preço em dois minutos, e uma conversa de quinze minutos chega para saber se a ordem que proponho serve ao seu caso.</p>
 </div></div></section>
