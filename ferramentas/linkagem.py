@@ -57,6 +57,7 @@ ANCORA = {
  '/blog/internet-morta-redes-sociais/': 'A internet está a morrer?',
  '/blog/openai-skydive-acessibilidade/': 'O Skydive e a acessibilidade',
  '/blog/fim-do-saas-2027-valor-verificavel/': 'O fim do SaaS e o valor verificável',
+ '/blog/ia-nas-pme-linha-prr/': 'A linha IA nas PME',
  '/blog/ataque-site-ministerio-justica/': 'O ataque ao site da Justiça',
  '/casos/':                      'Casos',
  '/casos/#caso-reconciliacao':   'Caso: reconciliação bancária',
@@ -126,6 +127,7 @@ JUNTAR = {
  '/gestao-de-trafego/chatgpt-ads/':['/seo/geo-aeo/', '/gestao-de-trafego/', '/diagnostico/'],
  '/automacoes/':              ['/automacoes/chatbot-whatsapp/', '/automacoes/agentes-de-ia/', '/diagnostico/'],
  # O blog. Cada artigo leva artigos vizinhos e as paginas de servico do tema.
+ '/blog/ia-nas-pme-linha-prr/': ['/automacoes/', '/blog/fim-do-saas-2027-valor-verificavel/', '/automacoes/agentes-de-ia/', '/blog/tendencias-de-ia-em-portugal/', '/automacoes/chatbot-whatsapp/', '/diagnostico/'],
  '/blog/fim-do-saas-2027-valor-verificavel/': ['/casos/', '/seo/consultor-ou-agencia/', '/blog/openai-skydive-acessibilidade/', '/automacoes/', '/blog/internet-morta-redes-sociais/', '/diagnostico/'],
  '/blog/openai-skydive-acessibilidade/': ['/automacoes/agentes-de-ia/', '/blog/agentes-de-ia-simples-grok-bot-muse-dots/', '/blog/internet-morta-redes-sociais/', '/criacao-de-sites/', '/blog/gemini-dezembro-2026/', '/diagnostico/'],
  '/blog/internet-morta-redes-sociais/': ['/seo/geo-aeo/', '/ai-info/', '/blog/ai-act-ia-no-marketing/', '/gestao-de-trafego/meta-ads/', '/blog/aparecer-nas-respostas-do-chatgpt/', '/diagnostico/'],
@@ -216,7 +218,8 @@ TECTO = {'/seo/': 14,
 # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
 # ou ataque ao site da Justica) sem tirar nada do que la estava.
 # 16/12/2026: tecto +1 para mostrar o artigo do Skydive, sem tirar nada.
-'/automacoes/agentes-de-ia/': 10,
+# 16/12/2026: tecto +1 para mostrar o artigo da linha IA nas PME, sem tirar nada.
+'/automacoes/agentes-de-ia/': 11,
 '/seo/agencia-seo-porto/': 8,
 '/seo/contabilistas/': 8,
          '/seo/sectores/': 9,
@@ -235,7 +238,8 @@ TECTO = {'/seo/': 14,
          # 16/12/2026: tecto +1 para mostrar o artigo do Skydive, sem tirar nada.
          '/criacao-de-sites/': 11,
          # 16/12/2026: tecto +1 para mostrar o artigo do fim do SaaS, sem tirar nada.
-         '/automacoes/': 12,
+         # 16/12/2026: tecto +1 para mostrar o artigo da linha IA nas PME, sem tirar nada.
+         '/automacoes/': 13,
          '/gestao-de-trafego/': 8,
          # 26/11/2026: subiu de 7 para 8 para a pagina de servico mostrar o
          # artigo de analise do proprio canal, sem tirar nada do que la estava.
