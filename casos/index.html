@@ -2045,7 +2045,7 @@ var n=document.querySelector(".nav");if(n)s.style.setProperty("--nav",n.offsetHe
       var esq = folhas.map(function(f){ return f.querySelector(".pag--e"); });
       var dir = folhas.map(function(f){ return f.querySelector(".pag--d"); });
       var tira = sec.querySelector(".tira ol"), elos = [].slice.call(sec.querySelectorAll(".tira a"));
-      var conta = sec.querySelector(".revista__conta b"), barra = document.querySelector(".nav");
+      var conta = sec.querySelector(".revista__conta strong"), barra = document.querySelector(".nav");
       var setas = [].slice.call(sec.querySelectorAll("[data-passo]"));
       var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       var modo = null, S = 0, navH = 0, pv = 0, pt = 0, raf = 0, actual = -1, virou = false;
