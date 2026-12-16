@@ -67,6 +67,8 @@ SERVICOS = {
         ['/criacao-de-sites/', '/seo/seo-tecnico/'],
 
     # --- SEO e respostas de IA ----------------------------------------------
+    '/blog/fim-do-saas-2027-valor-verificavel/':
+        ['/casos/', '/automacoes/'],
     '/blog/openai-skydive-acessibilidade/':
         ['/automacoes/agentes-de-ia/', '/criacao-de-sites/'],
     '/blog/gemini-dezembro-2026/':
