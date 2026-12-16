@@ -55,6 +55,7 @@ ANCORA = {
  '/blog/business-hub-chatgpt/': 'Reclamar o negócio no ChatGPT',
  '/blog/gemini-dezembro-2026/': 'O Gemini em Dezembro de 2026',
  '/blog/internet-morta-redes-sociais/': 'A internet está a morrer?',
+ '/blog/openai-skydive-acessibilidade/': 'O Skydive e a acessibilidade',
  '/blog/ataque-site-ministerio-justica/': 'O ataque ao site da Justiça',
  '/casos/':                      'Casos',
  '/casos/#caso-reconciliacao':   'Caso: reconciliação bancária',
@@ -124,6 +125,7 @@ JUNTAR = {
  '/gestao-de-trafego/chatgpt-ads/':['/seo/geo-aeo/', '/gestao-de-trafego/', '/diagnostico/'],
  '/automacoes/':              ['/automacoes/chatbot-whatsapp/', '/automacoes/agentes-de-ia/', '/diagnostico/'],
  # O blog. Cada artigo leva artigos vizinhos e as paginas de servico do tema.
+ '/blog/openai-skydive-acessibilidade/': ['/automacoes/agentes-de-ia/', '/blog/agentes-de-ia-simples-grok-bot-muse-dots/', '/blog/internet-morta-redes-sociais/', '/criacao-de-sites/', '/blog/gemini-dezembro-2026/', '/diagnostico/'],
  '/blog/internet-morta-redes-sociais/': ['/seo/geo-aeo/', '/ai-info/', '/blog/ai-act-ia-no-marketing/', '/gestao-de-trafego/meta-ads/', '/blog/aparecer-nas-respostas-do-chatgpt/', '/diagnostico/'],
  '/blog/gemini-dezembro-2026/': ['/automacoes/agentes-de-ia/', '/automacoes/', '/seo/geo-aeo/', '/blog/seo-ai-overviews-modo-ia-google/', '/blog/anuncios-chatgpt-google-ai-mode/', '/diagnostico/'],
  '/blog/ataque-site-ministerio-justica/': ['/criacao-de-sites/', '/seo/seo-tecnico/', '/blog/php2shell-dados-de-clientes/', '/automacoes/', '/diagnostico/'],
@@ -210,7 +212,8 @@ TECTO = {'/seo/': 14,
 '/casos/': 8,
 # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
 # ou ataque ao site da Justica) sem tirar nada do que la estava.
-'/automacoes/agentes-de-ia/': 9,
+# 16/12/2026: tecto +1 para mostrar o artigo do Skydive, sem tirar nada.
+'/automacoes/agentes-de-ia/': 10,
 '/seo/agencia-seo-porto/': 8,
 '/seo/contabilistas/': 8,
          '/seo/sectores/': 9,
@@ -226,7 +229,8 @@ TECTO = {'/seo/': 14,
          '/seo/seo-local/': 8,
          # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
          # ou ataque ao site da Justica) sem tirar nada do que la estava.
-         '/criacao-de-sites/': 10,
+         # 16/12/2026: tecto +1 para mostrar o artigo do Skydive, sem tirar nada.
+         '/criacao-de-sites/': 11,
          '/automacoes/': 11,
          '/gestao-de-trafego/': 8,
          # 26/11/2026: subiu de 7 para 8 para a pagina de servico mostrar o

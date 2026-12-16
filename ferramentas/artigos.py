@@ -67,6 +67,8 @@ SERVICOS = {
         ['/criacao-de-sites/', '/seo/seo-tecnico/'],
 
     # --- SEO e respostas de IA ----------------------------------------------
+    '/blog/openai-skydive-acessibilidade/':
+        ['/automacoes/agentes-de-ia/', '/criacao-de-sites/'],
     '/blog/gemini-dezembro-2026/':
         ['/automacoes/agentes-de-ia/', '/seo/geo-aeo/'],
     '/blog/internet-morta-redes-sociais/':

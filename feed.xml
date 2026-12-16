@@ -5,8 +5,15 @@
     <link>https://wandofi.pt/blog/</link>
     <description>SEO, sites e automacoes para negocios em Portugal. Escrito por Mauro Cordeiro, consultor de projectos em Lisboa.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wandofi.pt/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Skydive da OpenAI: o computador pela voz e a acessibilidade</title>
+      <link>https://wandofi.pt/blog/openai-skydive-acessibilidade/</link>
+      <guid isPermaLink="true">https://wandofi.pt/blog/openai-skydive-acessibilidade/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A OpenAI lançou o Skydive a 14 de Dezembro de 2026: o ChatGPT vê o ecrã do Mac e trabalha nele pela voz. O que faz, quem tem acesso em Portugal, o que acho dele e porque pode pesar muito para quem tem limitações físicas em 2027.</description>
+    </item>
     <item>
       <title>A internet está a morrer? Redes sociais, bots e o que é real</title>
       <link>https://wandofi.pt/blog/internet-morta-redes-sociais/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://wandofi.pt/blog/agentes-de-ia-a-medida/</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <description>Construo agentes de IA à medida para pessoas e empresas: skills, workflows, instalação e implementação remota, ligados às suas ferramentas.</description>
-    </item>
-    <item>
-      <title>Tendências de IA em Portugal em 2026</title>
-      <link>https://wandofi.pt/blog/tendencias-de-ia-em-portugal/</link>
-      <guid isPermaLink="true">https://wandofi.pt/blog/tendencias-de-ia-em-portugal/</guid>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-      <description>O que está em alta na inteligência artificial em Portugal em 2026: agentes de IA, ferramentas, automação e marketing. Guia prático, em linguagem clara.</description>
     </item>
   </channel>
 </rss>
