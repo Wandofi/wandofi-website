@@ -67,6 +67,8 @@ SERVICOS = {
         ['/criacao-de-sites/', '/seo/seo-tecnico/'],
 
     # --- SEO e respostas de IA ----------------------------------------------
+    '/blog/google-top-30-resultados/':
+        ['/seo/', '/seo/consultor-seo/', '/seo/seo-tecnico/'],
     '/blog/ia-nas-pme-linha-prr/':
         ['/automacoes/', '/automacoes/agentes-de-ia/'],
     '/blog/fim-do-saas-2027-valor-verificavel/':

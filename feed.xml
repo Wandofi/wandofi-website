@@ -5,8 +5,15 @@
     <link>https://wandofi.pt/blog/</link>
     <description>SEO, sites e automacoes para negocios em Portugal. Escrito por Mauro Cordeiro, consultor de projectos em Lisboa.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wandofi.pt/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google só mostra 30 resultados sem sessão: o que muda no SEO</title>
+      <link>https://wandofi.pt/blog/google-top-30-resultados/</link>
+      <guid isPermaLink="true">https://wandofi.pt/blog/google-top-30-resultados/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Desde 16 de Dezembro de 2026, quem pesquisa na Google sem sessão iniciada só vê os 30 primeiros resultados. O que isso muda nos relatórios de SEO e quatro ajustes práticos para uma pequena empresa.</description>
+    </item>
     <item>
       <title>Linha IA nas PME: aviso, candidaturas e o que fazer agora</title>
       <link>https://wandofi.pt/blog/ia-nas-pme-linha-prr/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://wandofi.pt/blog/reconciliacao-bancaria-toconline/</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
       <description>Passo a passo real: extractos do BPI e do Millennium, documentos do TOConline e do Avaza, cruzados por chave referencial em Apps Script. 92 por cento automático, fecho de 5 horas para 20 minutos.</description>
-    </item>
-    <item>
-      <title>Grok Bot, Muse e Dots: agentes de IA simples</title>
-      <link>https://wandofi.pt/blog/agentes-de-ia-simples-grok-bot-muse-dots/</link>
-      <guid isPermaLink="true">https://wandofi.pt/blog/agentes-de-ia-simples-grok-bot-muse-dots/</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Três agentes de IA para quem não é técnico, por ordem: o Grok Bot, que agora chama o Claude para o trabalho pesado, o Muse da Meta, e os Dots do ChatGPT.</description>
     </item>
   </channel>
 </rss>

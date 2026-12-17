@@ -58,6 +58,7 @@ ANCORA = {
  '/blog/openai-skydive-acessibilidade/': 'O Skydive e a acessibilidade',
  '/blog/fim-do-saas-2027-valor-verificavel/': 'O fim do SaaS e o valor verificável',
  '/blog/ia-nas-pme-linha-prr/': 'A linha IA nas PME',
+ '/blog/google-top-30-resultados/': 'A Google e o limite do top 30',
  '/blog/ataque-site-ministerio-justica/': 'O ataque ao site da Justiça',
  '/casos/':                      'Casos',
  '/casos/#caso-reconciliacao':   'Caso: reconciliação bancária',
@@ -127,6 +128,7 @@ JUNTAR = {
  '/gestao-de-trafego/chatgpt-ads/':['/seo/geo-aeo/', '/gestao-de-trafego/', '/diagnostico/'],
  '/automacoes/':              ['/automacoes/chatbot-whatsapp/', '/automacoes/agentes-de-ia/', '/diagnostico/'],
  # O blog. Cada artigo leva artigos vizinhos e as paginas de servico do tema.
+ '/blog/google-top-30-resultados/': ['/seo/consultor-seo/', '/blog/fim-do-saas-2027-valor-verificavel/', '/diagnostico/'],
  '/blog/ia-nas-pme-linha-prr/': ['/automacoes/', '/blog/fim-do-saas-2027-valor-verificavel/', '/automacoes/agentes-de-ia/', '/blog/tendencias-de-ia-em-portugal/', '/automacoes/chatbot-whatsapp/', '/diagnostico/'],
  '/blog/fim-do-saas-2027-valor-verificavel/': ['/casos/', '/seo/consultor-ou-agencia/', '/blog/openai-skydive-acessibilidade/', '/automacoes/', '/blog/internet-morta-redes-sociais/', '/diagnostico/'],
  '/blog/openai-skydive-acessibilidade/': ['/automacoes/agentes-de-ia/', '/blog/agentes-de-ia-simples-grok-bot-muse-dots/', '/blog/internet-morta-redes-sociais/', '/criacao-de-sites/', '/blog/gemini-dezembro-2026/', '/diagnostico/'],
@@ -212,7 +214,8 @@ MAX = 7
 #
 # 15 de Novembro de 2026: mais tres excepcoes, pelos dois artigos novos. A
 # /criacao-de-sites/ nao tinha artigo nenhum no bloco e passa a ter dois.
-TECTO = {'/seo/': 14,
+TECTO = {'/seo/': 15,
+# 17/12/2026: tecto +1 para mostrar o artigo do limite do top 30 da Google, sem tirar nada.
 # 16/12/2026: tecto +1 para mostrar o artigo do fim do SaaS, sem tirar nada.
 '/casos/': 9,
 # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
@@ -228,10 +231,12 @@ TECTO = {'/seo/': 14,
          # 11/12/2026: tecto +1 para mostrar o artigo da internet morta e a
          # comparacao consultor ou agencia, sem tirar nada do que la estava.
          '/seo/geo-aeo/': 13,
-         '/seo/consultor-seo/': 8,
+         # 17/12/2026: tecto +1 para mostrar o artigo do limite do top 30 da Google, sem tirar nada.
+         '/seo/consultor-seo/': 9,
          # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
          # ou ataque ao site da Justica) sem tirar nada do que la estava.
-         '/seo/seo-tecnico/': 10,
+         # 17/12/2026: tecto +1 para mostrar o artigo do limite do top 30 da Google, sem tirar nada.
+         '/seo/seo-tecnico/': 11,
          '/seo/seo-local/': 8,
          # 09/12/2026: tecto +1 para mostrar o artigo novo (Gemini de Dezembro
          # ou ataque ao site da Justica) sem tirar nada do que la estava.
